@@ -1,0 +1,11 @@
+URL: http://127.0.0.1:42885/admin/sales-channels-manager
+Path: Боковая панель -> Магазин -> Каналы продаж
+Description: Страница «Каналы продаж» в версии 2.5: переход ко всем каналам в Marketplace, карточка канала с проверкой модуля-провайдера и блок рекомендованных каналов для страны проекта.
+
+Annotation:
+- Переход к модулям каналов продаж в Marketplace
+- Статус канала и кнопка установки модуля-провайдера
+- Рекомендованные каналы для страны проекта
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

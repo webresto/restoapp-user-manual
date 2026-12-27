@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/order/edit/ord-demo-1001
+Path: Боковая панель -> Платформа -> Заказы -> Редактировать -> Логи заказа
+Description: Встроенный просмотрщик логов заказа (Order Logs Viewer) в версии 2.5: фильтрация по уровням (debug, info, warn, error) и модулям, поиск и выгрузка лога в файл.
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

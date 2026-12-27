@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/firebase-notifications/web
+Path: Уведомления -> Каналы уведомлений -> Browser push (fcm-web) -> Настроить
+Description: Страница настройки браузерных push-уведомлений FCM (fcm-web): загрузка общего Service account JSON и форма публичной веб-конфигурации Firebase с VAPID-ключом.
+
+Annotation:
+- Загрузка сервисного ключа Firebase (общий с мобильным каналом)
+- Публичный Web Config и VAPID-ключ для браузерных push-уведомлений
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

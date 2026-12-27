@@ -1,0 +1,11 @@
+URL: http://127.0.0.1:42885/admin/openharness-agent
+Path: Боковая панель -> Инструменты -> RestoApp Ассистент
+Description: Интерфейс ИИ-помощника RestoApp Assistant (OpenHarness): быстрые подсказки запросов, поле ввода сообщения, управление сессией (новый чат, сжатие контекста), выбор модели и панель дневных лимитов.
+
+Annotation:
+- Быстрые примеры запросов к данным ресторана
+- Поле ввода вопроса и отправка файлов
+- Панели выбора модели, окна контекста и лимитов
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

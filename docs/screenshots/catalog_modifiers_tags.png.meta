@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/model/dish/edit/c1f515f9-0b34-4f08-9c23-5210e4f00dca
+Path: Platform -> Products -> Margherita Pizza -> Edit (Modifiers, Tags, Work Time)
+Description: Visual v2.5 controls on the dish edit form: two-level Modifiers Editor (group rules and option rows), Tags Editor chips with catalog autocomplete, and Work Time schedule editor.
+
+Annotation:
+- Two-level Modifiers Editor (groups and modifier dishes)
+- Tags Editor with catalog-wide tag autocomplete
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

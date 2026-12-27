@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/notifications-manager
+Path: Sidebar -> Notifications -> Notifications -> Dashboard
+Description: Notifications Manager Dashboard tab showing volume, failed deliveries, and cost KPI cards, daily charts, and the four-tab navigation bar (Dashboard, Settings, Channels, Activity).
+
+Annotation:
+- Section tabs: Dashboard, Settings, Channels, Activity
+- KPI summary cards for sent, failed, and delivery cost
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

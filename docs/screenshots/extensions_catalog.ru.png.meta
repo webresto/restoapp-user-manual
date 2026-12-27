@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/modules/catalog
+Path: Боковая панель -> Магазин -> Расширения -> Установить модуль
+Description: Каталог модулей Marketplace с поиском, фильтрами по группам и тегам и кнопками установки модулей.
+
+Annotation:
+- Фильтры поиска по названию, группе и тегам
+- Карточки доступных модулей с версией и кнопкой «Установить»
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

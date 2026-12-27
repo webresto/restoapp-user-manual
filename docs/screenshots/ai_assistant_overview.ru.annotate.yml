@@ -1,0 +1,35 @@
+input: ai_assistant_overview.ru.png
+description: >-
+  Страница RestoApp Assistant (OpenHarness) с полем ввода вопроса, панелями модели/контекста и лимитов и
+  быстрыми подсказками.
+annotation_goal: Выделить кнопку нового чата, поле ввода запроса и панели модели/контекста и лимитов.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Кнопка «Новый чат» для очистки текущей сессии диалога.
+    target: Новый чат button
+    success_criteria: Обрамляет кнопку «Новый чат» в правом верхнем углу.
+    x: 1272
+    'y': 98
+    width: 126
+    height: 40
+    label: Новый диалог
+  - type: rect
+    description: Поле ввода вопроса на естественном языке с поддержкой вложений и команд.
+    target: Message composer box
+    success_criteria: Обрамляет поле ввода запроса без перекрытия текста.
+    x: 504
+    'y': 428
+    width: 676
+    height: 102
+    label: Запрос к данным
+  - type: rect
+    description: Примеры быстрых запросов по заказам и MCP.
+    target: Quick prompt chips
+    success_criteria: Обрамляет три кнопки быстрых подсказок.
+    x: 584
+    'y': 618
+    width: 516
+    height: 94
+    label: Быстрые запросы

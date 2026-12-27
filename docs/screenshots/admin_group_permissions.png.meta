@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/model/Group/edit/2
+Path: Sidebar -> System -> Groups -> Marketer -> Edit
+Description: Editing the Marketer group showing member assignment and department-grouped permission checkboxes (Catalog, Marketing, Notifications, Store, Reports, AI assistant, and model CRUD rights).
+
+Annotation:
+- Group name, description, and assigned users
+- Department-grouped access permission checkboxes
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/settings-manager#NO_SYNC_OUT_OF_STOCKS
+Path: Боковая панель -> Система -> Настройки -> NO_SYNC_OUT_OF_STOCKS
+Description: Редактирование настройки с меткой «Требуется перезапуск»: описание, переключатель значения, значение по умолчанию, кнопки «Сохранить» и «Сбросить по умолчанию».
+
+Annotation:
+- Метка «Требуется перезапуск» (Restart required)
+- Кнопки «Сохранить» и «Сбросить по умолчанию»
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

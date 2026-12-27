@@ -1,3 +1,6 @@
-URL: http://localhost:42880/admin/promocodes-manager
-Path: Sidebar -> Маркетинг -> Промокоды -> вкладка Промокоды
-Description: Список промокодов с поиском, фильтрами по статусу и привязке, бейджами статуса и кнопкой + Промокод.
+URL: http://127.0.0.1:42885/admin/promocodes-manager#codes
+Path: Боковая панель -> Маркетинг -> Промокоды
+Description: Список и редактор промокодов в версии 2.5: фильтр доступности (Включён / Отключён), статус «Отключён» у кода SUMMER25 и переключатель «Промокод включён» в форме редактирования.
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

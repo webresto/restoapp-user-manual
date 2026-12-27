@@ -1,3 +1,6 @@
-URL: http://localhost:42880/admin/promocodes-manager
-Path: Sidebar -> Marketing -> Promo codes -> Promo codes tab
-Description: List of promo codes with search, status and binding filters, status badges, and the + Promo code button.
+URL: http://127.0.0.1:42885/admin/promocodes-manager#codes
+Path: Sidebar -> Marketing -> Promo codes
+Description: Promo codes list and editor in v2.5 showing the availability filter (Enabled / Disabled), the Disabled badge on SUMMER25, and the Promo code is enabled toggle.
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

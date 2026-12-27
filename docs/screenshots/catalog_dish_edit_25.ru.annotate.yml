@@ -1,0 +1,13 @@
+input: catalog_dish_edit_25.ru.png
+description: Карточка блюда с артикулом, описанием, составом и кнопкой «Сохранить».
+annotation_goal: Рамка выделяет оба поля, подписи остаются читаемыми.
+annotations:
+  - type: rect
+    description: Поля артикула и описания
+    target: Поля артикула и описания
+    success_criteria: Рамка выделяет оба поля, подписи остаются читаемыми.
+    x: 247
+    'y': 319
+    width: 950
+    height: 226
+    opacity: 0

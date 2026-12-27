@@ -1,11 +1,10 @@
-URL: http://localhost:42880/admin/notifications-manager
-Path: Sidebar -> Notifications -> Notifications
-Description: Список истории уведомлений. Показывает отправленные уведомления с фильтрами по статусу, группе и дате. Справа — панель деталей.
+URL: http://127.0.0.1:42885/admin/notifications-manager
+Path: Sidebar -> Notifications -> Notifications -> Activity
+Description: Notifications Manager Activity tab in v2.5 showing sub-tabs (Notification history, Send notification, Send test), filters, and delivery history rows.
 
 Annotation:
-- Табы Dashboard / Types / Events / Channels / Activity вверху страницы
-- Фильтры: поиск по тексту, статус, группа, дата
-- Строки списка: пользователь, статус (sent/failed), группа (user/manager), время
+- Activity sub-tabs: Notification history, Send notification, Send test
+- Notification history filters and delivery rows
 
 Masking:
-- UUID в колонке ID заменены на xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx через DOM
+- - Demo customer represented as placeholder "Имя Клиента" / user-demo-0001

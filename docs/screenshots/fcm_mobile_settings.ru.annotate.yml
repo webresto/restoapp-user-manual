@@ -1,0 +1,13 @@
+input: fcm_mobile_settings.ru.png
+description: Настройки мобильных FCM-уведомлений с загрузкой JSON сервисного аккаунта и статусом ключа.
+annotation_goal: Рамка обводит область загрузки, не перекрывая кнопку и подсказку.
+annotations:
+  - type: rect
+    description: Область загрузки JSON сервисного аккаунта
+    target: Область загрузки JSON сервисного аккаунта
+    success_criteria: Рамка обводит область загрузки, не перекрывая кнопку и подсказку.
+    x: 310
+    'y': 365
+    width: 1077
+    height: 180
+    opacity: 0

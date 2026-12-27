@@ -1,0 +1,11 @@
+URL: http://127.0.0.1:42885/admin/openharness-agent
+Path: Sidebar -> Tools -> RestoApp Assistant
+Description: RestoApp Assistant (OpenHarness) chat interface showing prompt suggestions, message composer, session controls (new chat, context compaction), model & context meter, and daily budget limits.
+
+Annotation:
+- Suggested data queries
+- Message composer and attachments
+- Model, context usage, and budget limits panels
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

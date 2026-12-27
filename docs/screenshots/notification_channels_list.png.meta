@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/notification-channels
+URL: http://127.0.0.1:42885/admin/notification-channels
 Path: Sidebar -> Notifications -> Notification channels
-Description: Delivery channel list with Channel, Status, Enabled, Groups, Weight, Cost, Force send and Class columns and a Refresh channels action.
+Description: Notification channels table in v2.5 showing status, enabled switch, recipient groups, weight, cost, Final channel (stop escalation) toggle, and force send.
 
 Annotation:
-- Status (configured / Configure link)
-- Enabled toggle
-- Weight (priority)
+- Channel status and Configure link
+- Enabled, weight, cost, and Final channel (stop escalation) controls
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

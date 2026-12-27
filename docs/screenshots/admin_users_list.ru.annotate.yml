@@ -1,0 +1,24 @@
+input: admin_users_list.ru.png
+description: Раздел «Система -> Пользователи» со списком сотрудников админ-панели.
+annotation_goal: Выделить кнопку создания сотрудника и таблицу учётных записей админки.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Кнопка добавления новой учётной записи сотрудника.
+    target: + create button
+    success_criteria: Обрамляет кнопку создания пользователя.
+    x: 268
+    'y': 100
+    width: 110
+    height: 42
+    label: Добавить сотрудника
+  - type: rect
+    description: Колонки признака администратора, подтверждения профиля и API-ключа сотрудников.
+    target: Role and API key columns
+    success_criteria: Охватывает колонки прав и API-ключа без наложения на кнопку создания.
+    x: 610
+    'y': 174
+    width: 806
+    height: 192
+    label: Флаг админа и API-ключ

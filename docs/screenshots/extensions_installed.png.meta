@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/modules/versions
+Path: Sidebar -> Store -> Extensions
+Description: Installed Extensions page listing installed modules and core packages with their versions, the Install module button, and Remove actions.
+
+Annotation:
+- Install module — open the Marketplace catalog
+- Installed extensions and core packages list
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

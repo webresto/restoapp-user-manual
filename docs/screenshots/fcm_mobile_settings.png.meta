@@ -1,0 +1,9 @@
+URL: http://127.0.0.1:42885/admin/firebase-notifications/mobile
+Path: Notifications -> Notification channels -> Mobile push -> Configure
+Description: FCM mobile settings with the service account JSON upload and key status.
+
+Annotation:
+- Service account JSON upload area
+
+Capture:
+- Captured with a read-only browser adapter for the release FCM loading error. No Firebase key was uploaded.

@@ -1,5 +1,5 @@
 site_name: RestoApp User Manual
-site_description: RestoApp administration system user manual
+site_description: RestoApp 2.5 administration system user manual
 site_author: RestoApp Team
 
 theme:
@@ -37,7 +37,7 @@ theme:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/restoapp
+      link: https://github.com/webresto
     - icon: fontawesome/solid/globe
       link: https://restoapp.org
 
@@ -51,8 +51,6 @@ markdown_extensions:
 plugins:
   - search
   - i18n:
-      default_language: en
-      re_build: true
       languages:
         - locale: en
           name: English
@@ -62,7 +60,7 @@ plugins:
           name: Русский
           build: true
           site_name: RestoApp Руководство пользователя
-          site_description: Руководство пользователя системы администрирования RestoApp
+          site_description: Руководство пользователя системы администрирования RestoApp 2.5
           nav:
             - 'Разделы системы':
                 - 'Главная': index.md
@@ -70,6 +68,7 @@ plugins:
                 - 'Менеджер склада': stock-manager.md
                 - 'Управление заказами': orders.md
                 - 'Каналы продаж': sales-channels.md
+                - 'Расширения и Marketplace': extensions.md
                 - 'Маркетинг': marketing.md
                 - 'Пользователи и группы': users-and-groups.md
                 - 'Менеджер уведомлений': notifications-manager.md
@@ -77,6 +76,7 @@ plugins:
                 - 'Менеджер настроек': settings-manager.md
                 - 'Чек-лист настройки': setup-checklist.md
                 - 'Отчёт по заказам': orders-report.md
+                - 'RestoApp Ассистент': ai-assistant.md
                 - 'Настройки FCM': fcm-settings.md
 
 nav:
@@ -86,6 +86,7 @@ nav:
       - 'Stock Manager': stock-manager.md
       - 'Order Management': orders.md
       - 'Sales Channels': sales-channels.md
+      - 'Extensions & Marketplace': extensions.md
       - 'Marketing': marketing.md
       - 'Users and Groups': users-and-groups.md
       - 'Notifications Manager': notifications-manager.md
@@ -93,6 +94,7 @@ nav:
       - 'Settings Manager': settings-manager.md
       - 'Setup Checklist': setup-checklist.md
       - 'Orders Report': orders-report.md
+      - 'RestoApp Assistant': ai-assistant.md
       - 'FCM Settings': fcm-settings.md
 
 extra_css:

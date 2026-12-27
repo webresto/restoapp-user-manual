@@ -1,0 +1,35 @@
+input: notifications_dashboard.ru.png
+description: >-
+  Вкладка «Дашборд» менеджера уведомлений в версии 2.5 с четырьмя разделами, карточками KPI и разбивкой по
+  статусам.
+annotation_goal: Показать переключатель четырёх разделов, карточки KPI и распределение статусов.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: 'Переключатель четырёх вкладок: Дашборд, Настройки, Каналы, Активность.'
+    target: Tabs bar under header
+    success_criteria: Обрамляет панель четырёх вкладок.
+    x: 298
+    'y': 212
+    width: 422
+    height: 48
+    label: 4 раздела уведомлений
+  - type: rect
+    description: Сводные карточки количества уведомлений и стоимости доставки.
+    target: KPI cards row
+    success_criteria: Охватывает четыре карточки показателей.
+    x: 316
+    'y': 386
+    width: 1056
+    height: 152
+    label: Объём и стоимость
+  - type: rect
+    description: Распределение уведомлений по статусам (Отправил, Читать, Неуспешный).
+    target: По статусам card
+    success_criteria: Обрамляет блок «По статусам».
+    x: 850
+    'y': 582
+    width: 542
+    height: 162
+    label: Статусы и ошибки

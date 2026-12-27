@@ -1,0 +1,33 @@
+input: catalog_modifiers_editor.ru.png
+description: Двухуровневый визуальный редактор модификаторов блюда в RestoApp 2.5.
+annotation_goal: Выделить кнопки предпросмотра/добавления группы, правила группы и список опций модификаторов.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Кнопки предпросмотра модификаторов и добавления новой группы.
+    target: Preview and + Add group buttons
+    success_criteria: Обрамляет кнопки предпросмотра и добавления группы.
+    x: 948
+    'y': 122
+    width: 222
+    height: 40
+    label: Предпросмотр и + Группа
+  - type: rect
+    description: Привязка категории модификаторов и лимиты выбора (мин, макс, бесплатно, обязательность).
+    target: Modifier group rules
+    success_criteria: Охватывает настройки группы модификаторов.
+    x: 294
+    'y': 214
+    width: 862
+    height: 218
+    label: Правила группы модификаторов
+  - type: rect
+    description: Карточки конкретных блюд-модификаторов с индивидуальными количествами.
+    target: Modifier dish option rows
+    success_criteria: Охватывает список опций модификаторов.
+    x: 294
+    'y': 472
+    width: 862
+    height: 408
+    label: Позиции модификаторов

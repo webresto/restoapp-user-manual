@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/notifications-manager
+Path: Боковая панель -> Уведомления -> Уведомления -> Дашборд
+Description: Вкладка обзора (Dashboard) менеджера уведомлений: сводные карточки объёма, ошибок и стоимости доставки, графики по дням и переключатель четырёх разделов (Обзор, Настройки, Каналы, Активность).
+
+Annotation:
+- Переключатель разделов: Обзор, Настройки, Каналы, Активность
+- Карточки KPI по отправкам, ошибкам и стоимости
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

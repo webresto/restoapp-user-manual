@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/model/Group/edit/2
+Path: Боковая панель -> Система -> Группы -> Marketer -> Редактировать
+Description: Форма редактирования группы доступа Marketer: выбор пользователей и матрица токенов разрешений по отделам (Catalog, Marketing, Notifications, Store, Reports, AI assistant, модели данных).
+
+Annotation:
+- Название, описание и участники группы
+- Токены прав доступа, сгруппированные по разделам системы
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

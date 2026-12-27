@@ -1,0 +1,24 @@
+input: extensions_catalog.ru.png
+description: Каталог модулей Marketplace с поиском, фильтрами по группе и тегам и кнопками установки.
+annotation_goal: Показать панель фильтрации и карточку модуля с кнопкой установки.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Панель поиска и фильтрации модулей по группе и тегам.
+    target: Search, Group, Tags filter bar
+    success_criteria: Прямоугольник охватывает поля поиска, группы, тегов и кнопку «Найти».
+    x: 398
+    'y': 242
+    width: 672
+    height: 46
+    label: Поиск и фильтры
+  - type: rect
+    description: Карточка модуля в каталоге с тегами, версией и кнопкой «Установить».
+    target: admin-frontend catalog row
+    success_criteria: Прямоугольник обрамляет первую строку каталога с кнопкой «Установить».
+    x: 398
+    'y': 444
+    width: 890
+    height: 58
+    label: Установка модуля

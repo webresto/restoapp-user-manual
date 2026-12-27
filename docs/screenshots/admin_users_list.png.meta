@@ -1,0 +1,11 @@
+URL: http://127.0.0.1:42885/admin/model/User
+Path: Sidebar -> System -> Users
+Description: Administrative staff accounts list under System -> Users showing the administrator and staff accounts for Operator and Marketer roles.
+
+Annotation:
+- Create staff user button
+- Admin panel staff accounts and administrator status
+
+Masking:
+- Synthetic demo staff accounts (operator_1, marketer_1)
+- User API key masked with "API-KEY-MASKED" via DOM before capture

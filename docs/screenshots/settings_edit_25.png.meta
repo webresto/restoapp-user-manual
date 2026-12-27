@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/settings-manager#NO_SYNC_OUT_OF_STOCKS
+Path: Sidebar -> System -> Settings -> NO_SYNC_OUT_OF_STOCKS
+Description: Editing a setting flagged Restart required in v2.5: description, boolean value selector, default value indicator, Save, and Reset to default buttons.
+
+Annotation:
+- Restart required badge
+- Save and Reset to default actions
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

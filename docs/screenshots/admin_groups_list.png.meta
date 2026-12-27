@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/Group
+Path: Sidebar -> System -> Groups
+Description: Access permission groups under System -> Groups showing the default v2.5 roles: Operator and Marketer.
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

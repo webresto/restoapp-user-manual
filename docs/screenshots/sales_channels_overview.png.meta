@@ -1,0 +1,11 @@
+URL: http://127.0.0.1:42885/admin/sales-channels-manager
+Path: Sidebar -> Store -> Sales Channels
+Description: Sales Channels page in v2.5 showing the Marketplace link, configured channel card with provider status check, and recommended channel providers for the project country.
+
+Annotation:
+- Browse all sales channel providers in Marketplace
+- Channel readiness badge and Install provider action
+- Recommended channel types for your country
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

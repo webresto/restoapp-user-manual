@@ -1,0 +1,11 @@
+URL: http://127.0.0.1:42885/admin/model/User
+Path: Боковая панель -> Система -> Пользователи
+Description: Список учётных записей сотрудников админ-панели (System -> Users): главный администратор и сотрудники ролей Operator и Marketer.
+
+Annotation:
+- Создание учётной записи сотрудника
+- Список аккаунтов админ-панели и признак администратора
+
+Masking:
+- Synthetic demo staff accounts (operator_1, marketer_1)
+- User API key masked with "API-KEY-MASKED" via DOM before capture

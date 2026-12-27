@@ -1,22 +1,24 @@
 input: notification_channels_list.ru.png
-width: 1680
+description: Список каналов уведомлений в версии 2.5 со статусом, весом, стоимостью и переключателем «Финальный канал».
+annotation_goal: Выделить статус с переходом к настройке и колонки веса, стоимости и остановки эскалации.
+width: 1440
 height: 900
 annotations:
   - type: rect
-    x: 510
-    y: 308
+    description: Статус канала и ссылка «Настроить →».
+    target: Status column
+    success_criteria: Обрамляет колонку «Статус» со ссылками «Настроить →».
+    x: 482
+    'y': 274
     width: 140
-    height: 128
-    label: "Статус"
+    height: 216
+    label: Статус и настройка
   - type: rect
-    x: 658
-    y: 308
-    width: 110
-    height: 128
-    label: "Включён"
-  - type: rect
-    x: 1038
-    y: 308
-    width: 128
-    height: 128
-    label: "Вес (приоритет)"
+    description: Приоритет (Масса), стоимость отправки и переключатель «Финальный канал» (остановка эскалации).
+    target: Weight, Cost, and Final channel columns
+    success_criteria: Охватывает колонки Масса, Расходы и Финальный канал.
+    x: 996
+    'y': 274
+    width: 316
+    height: 216
+    label: Вес, цена и стоп

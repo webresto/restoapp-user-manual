@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/Group
+Path: Боковая панель -> Система -> Группы
+Description: Группы прав доступа в разделе System -> Groups с предустановленными ролями версии 2.5: Operator (обработка заказов) и Marketer (каталог, маркетинг, уведомления, отчёты).
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

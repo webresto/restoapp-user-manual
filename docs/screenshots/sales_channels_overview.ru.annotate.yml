@@ -1,22 +1,35 @@
 input: sales_channels_overview.ru.png
-width: 1600
-height: 765
+description: >-
+  Страница «Каналы продаж» в версии 2.5: переход в Marketplace, карточка канала с проверкой провайдера и
+  рекомендации по стране.
+annotation_goal: Показать кнопку каталога каналов в Marketplace, карточку канала с установкой провайдера и блок рекомендаций.
+width: 1440
+height: 900
 annotations:
   - type: rect
-    x: 1338
-    y: 116
-    width: 210
-    height: 36
-    label: "Добавить свой канал"
+    description: Переход ко всем модулям-провайдерам каналов продаж в Marketplace.
+    target: Все каналы продаж в маркетплейсе button
+    success_criteria: Прямоугольник обрамляет кнопку перехода в Marketplace.
+    x: 1072
+    'y': 114
+    width: 320
+    height: 42
+    label: Каналы в Marketplace
   - type: rect
-    x: 606
-    y: 303
-    width: 93
-    height: 28
-    label: "Статус канала"
+    description: Карточка канала продаж со статусом провайдера, тегами платформ и кнопкой «Установить провайдер».
+    target: Main website channel card
+    success_criteria: Прямоугольник охватывает карточку канала Main website.
+    x: 318
+    'y': 294
+    width: 344
+    height: 382
+    label: Канал и провайдер
   - type: rect
-    x: 336
-    y: 388
-    width: 110
-    height: 26
-    label: "Вкл. / выкл."
+    description: Рекомендованные типы каналов продаж для страны проекта.
+    target: Рекомендовано для RU panel
+    success_criteria: Прямоугольник выделяет блок рекомендаций внизу страницы.
+    x: 298
+    'y': 736
+    width: 1094
+    height: 156
+    label: Рекомендации по стране

@@ -1,22 +1,35 @@
 input: sales_channels_overview.png
+description: >-
+  Sales Channels page in RestoApp 2.5 showing Marketplace link, provider-backed channel card, and country
+  recommendations.
+annotation_goal: Show the Marketplace providers button, channel provider notice & action, and country recommendations.
 width: 1440
 height: 900
 annotations:
   - type: rect
-    x: 1186
-    y: 114
-    width: 206
-    height: 40
-    label: "Create a channel"
+    description: Link to browse all sales-channel provider modules in the Marketplace.
+    target: All sales channels in marketplace button
+    success_criteria: Frames the top-right Marketplace button.
+    x: 1104
+    'y': 114
+    width: 288
+    height: 42
+    label: Marketplace providers
   - type: rect
-    x: 564
-    y: 303
-    width: 86
-    height: 28
-    label: "Status"
+    description: Provider readiness block with one-click Install provider button and platform tags.
+    target: Main website channel card
+    success_criteria: Frames the configured channel card and its provider notice.
+    x: 318
+    'y': 294
+    width: 344
+    height: 322
+    label: Channel & provider check
   - type: rect
-    x: 334
-    y: 407
-    width: 140
-    height: 30
-    label: "Enable / disable"
+    description: Country-specific channel suggestions with Marketplace search links.
+    target: Recommended for RU section
+    success_criteria: Frames the Recommended for RU panel at the bottom.
+    x: 298
+    'y': 678
+    width: 1094
+    height: 212
+    label: Recommended

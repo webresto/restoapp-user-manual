@@ -6,12 +6,26 @@ items:
   - page: catalog.ru.md
     title: "Действия с продуктом"
     image: product_actions.png
+  - page: catalog.ru.md
+    title: "Форма редактирования блюда"
+    image: catalog_dish_edit_25.ru.png
+    config: catalog_dish_edit_25.ru.annotate.yml
+  - page: catalog.ru.md
+    title: "Редактор модификаторов"
+    image: catalog_modifiers_editor.ru.png
+    config: catalog_modifiers_editor.ru.annotate.yml
+  - page: catalog.ru.md
+    title: "Редактор тегов в карточке блюда"
+    image: catalog_modifiers_tags.ru.png
   - page: orders.ru.md
     title: "Просмотр заказов в режиме Стопка"
     image: orders_stack.png
   - page: orders.ru.md
     title: "Просмотр заказов в режиме Канбан"
     image: orders_kanban.png
+  - page: orders.ru.md
+    title: "Просмотрщик логов заказа"
+    image: orders_logs_viewer.ru.png
   - page: stock-manager.ru.md
     title: "Нет в наличии"
     image: stock_out_of_stock.png
@@ -30,48 +44,28 @@ items:
   - page: stock-manager.ru.md
     title: "Режим списка"
     image: stock_list_view.png
-  - page: users-and-groups.ru.md
-    title: "Список пользователей"
-    image: platform_users.png
-  - page: users-and-groups.ru.md
-    title: "Меню действий пользователя"
-    image: user_actions.png
-  - page: users-and-groups.ru.md
-    title: "Список групп"
-    image: platform_groups.png
-  - page: users-and-groups.ru.md
-    title: "Матрица разрешений"
-    image: group_permissions.png
-  - page: notifications-manager.ru.md
-    title: "Список уведомлений"
-    image: notifications_list.png
-    config: notifications_list.annotate.yml
-  - page: notifications-manager.ru.md
-    title: "Детали уведомления"
-    image: notifications_detail.png
-    config: notifications_detail.annotate.yml
-  - page: settings-manager.ru.md
-    title: "Список настроек"
-    image: settings_list.png
-    config: settings_list.annotate.yml
-  - page: settings-manager.ru.md
-    title: "Редактирование настройки"
-    image: settings_edit.png
-    config: settings_edit.annotate.yml
-  - page: orders-report.ru.md
-    title: "Отчёт по заказам"
-    image: orders_report.png
-    config: orders_report.annotate.yml
-  - page: fcm-settings.ru.md
-    title: "Настройки FCM Mobile push"
-    image: fcm_settings.png
-    config: fcm_settings.annotate.yml
+  - page: sales-channels.ru.md
+    title: "Обзор каналов продаж"
+    image: sales_channels_overview.ru.png
+    config: sales_channels_overview.ru.annotate.yml
+  - page: sales-channels.ru.md
+    title: "Редактор канала продаж"
+    image: sales_channels_editor.ru.png
+    config: sales_channels_editor.ru.annotate.yml
+  - page: extensions.ru.md
+    title: "Установленные расширения"
+    image: extensions_installed.ru.png
+    config: extensions_installed.ru.annotate.yml
+  - page: extensions.ru.md
+    title: "Каталог Marketplace"
+    image: extensions_catalog.ru.png
+    config: extensions_catalog.ru.annotate.yml
   - page: marketing.ru.md
     title: "Дашборд промокодов"
     image: marketing_promocodes_dashboard.ru.png
     config: marketing_promocodes_dashboard.ru.annotate.yml
   - page: marketing.ru.md
-    title: "Список промокодов"
+    title: "Список и редактор промокодов в версии 2.5"
     image: marketing_promocodes_list.ru.png
   - page: marketing.ru.md
     title: "Активность промокодов"
@@ -83,11 +77,61 @@ items:
     title: "Форма настраиваемой акции"
     image: marketing_promotions_form.ru.png
     config: marketing_promotions_form.ru.annotate.yml
+  - page: users-and-groups.ru.md
+    title: "Список сотрудников админ-панели"
+    image: admin_users_list.ru.png
+    config: admin_users_list.ru.annotate.yml
+  - page: users-and-groups.ru.md
+    title: "Группы прав по умолчанию"
+    image: admin_groups_list.ru.png
+  - page: users-and-groups.ru.md
+    title: "Матрица разрешений группы"
+    image: admin_group_permissions.ru.png
+    config: admin_group_permissions.ru.annotate.yml
+  - page: notifications-manager.ru.md
+    title: "Дашборд уведомлений"
+    image: notifications_dashboard.ru.png
+    config: notifications_dashboard.ru.annotate.yml
+  - page: notifications-manager.ru.md
+    title: "Типы и шаблоны уведомлений"
+    image: notifications_types.ru.png
+    config: notifications_types.ru.annotate.yml
+  - page: notifications-manager.ru.md
+    title: "Журнал уведомлений и фильтры"
+    image: notifications_list.ru.png
+    config: notifications_list.annotate.yml
+  - page: notifications-manager.ru.md
+    title: "Детали уведомления"
+    image: notifications_detail.png
+    config: notifications_detail.annotate.yml
   - page: notification-channels.ru.md
     title: "Список каналов уведомлений"
     image: notification_channels_list.ru.png
     config: notification_channels_list.ru.annotate.yml
+  - page: settings-manager.ru.md
+    title: "Менеджер настроек: секреты и ENV"
+    image: settings_secret_env.ru.png
+    config: settings_secret_env.ru.annotate.yml
+  - page: settings-manager.ru.md
+    title: "Редактирование настройки с меткой Restart required"
+    image: settings_edit_25.ru.png
   - page: setup-checklist.ru.md
     title: "Обзор чек-листа настройки"
     image: setup_checklist_overview.ru.png
     config: setup_checklist_overview.ru.annotate.yml
+  - page: orders-report.ru.md
+    title: "Отчёт по заказам"
+    image: orders_report.png
+    config: orders_report.annotate.yml
+  - page: ai-assistant.ru.md
+    title: "RestoApp Ассистент"
+    image: ai_assistant_overview.ru.png
+    config: ai_assistant_overview.ru.annotate.yml
+  - page: fcm-settings.ru.md
+    title: "Настройки FCM Mobile push"
+    image: fcm_mobile_settings.ru.png
+    config: fcm_mobile_settings.ru.annotate.yml
+  - page: fcm-settings.ru.md
+    title: "Настройки FCM Web push"
+    image: fcm_web_settings.ru.png
+    config: fcm_web_settings.ru.annotate.yml

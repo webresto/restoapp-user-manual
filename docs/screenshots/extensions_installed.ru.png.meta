@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/modules/versions
+Path: Боковая панель -> Магазин -> Расширения
+Description: Страница «Установленные расширения»: список установленных модулей с версиями, кнопка перехода в каталог маркетплейса и кнопки удаления пользовательских модулей.
+
+Annotation:
+- Установить модуль — переход в каталог Marketplace
+- Список установленных расширений и системных пакетов
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

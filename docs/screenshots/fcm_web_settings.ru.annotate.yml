@@ -1,0 +1,26 @@
+input: fcm_web_settings.ru.png
+description: >-
+  Страница настройки браузерных push-уведомлений FCM: статус сервисного ключа и конфигурация веб-приложения с
+  VAPID.
+annotation_goal: Показать блок проверки сервисного ключа и форму Web Config + VAPID.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Несекретные поля сервисного аккаунта Firebase (общий ключ с мобильным каналом).
+    target: Ключ не загружен block
+    success_criteria: Обрамляет карточку статуса ключа.
+    x: 310
+    'y': 252
+    width: 1072
+    height: 232
+    label: Статус общего ключа
+  - type: rect
+    description: Загрузка JSON конфигурации веб-приложения Firebase и поля apiKey / projectId / VAPID.
+    target: Конфигурация веб-приложения и VAPID section
+    success_criteria: Охватывает карточку веб-конфигурации и VAPID.
+    x: 294
+    'y': 536
+    width: 1104
+    height: 356
+    label: Web Config и VAPID

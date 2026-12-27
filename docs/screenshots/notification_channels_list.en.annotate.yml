@@ -1,22 +1,26 @@
 input: notification_channels_list.png
-width: 1680
+description: >-
+  Notification channels list in RestoApp 2.5 with Status, Enabled, Weight, Cost, and Final channel (stop
+  escalation) controls.
+annotation_goal: Highlight channel configuration links and the Weight / Cost / Final channel columns.
+width: 1440
 height: 900
 annotations:
   - type: rect
-    x: 510
-    y: 308
+    description: Channel readiness status and Configure link to the adapter setup page.
+    target: Status column cells
+    success_criteria: Frames the Status column with Configure links.
+    x: 482
+    'y': 274
     width: 140
-    height: 128
-    label: "Status"
+    height: 184
+    label: Status & Configure
   - type: rect
-    x: 658
-    y: 308
-    width: 110
-    height: 128
-    label: "Enabled"
-  - type: rect
-    x: 1038
-    y: 308
-    width: 128
-    height: 128
-    label: "Weight (priority)"
+    description: Routing priority (Weight), per-message Cost, and Final channel (stop escalation) switch.
+    target: Weight, Cost, and Final channel columns
+    success_criteria: Frames Weight, Cost, and Final channel columns cleanly.
+    x: 996
+    'y': 274
+    width: 316
+    height: 184
+    label: Weight, Cost & Final

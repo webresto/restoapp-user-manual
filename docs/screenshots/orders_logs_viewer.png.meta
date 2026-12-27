@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/order/edit/ord-demo-1001
+Path: Sidebar -> Platform -> Orders -> Edit -> Order Logs
+Description: Built-in Order Logs Viewer in v2.5 showing log level filter pills (debug, info, warn, error), module filter, search, structured timeline entries, and file download.
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

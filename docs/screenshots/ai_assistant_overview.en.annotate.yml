@@ -1,0 +1,35 @@
+input: ai_assistant_overview.png
+description: >-
+  RestoApp Assistant (OpenHarness) page with composer, model/context & limits drawers, and quick prompt
+  suggestions.
+annotation_goal: Highlight the message composer, model/context & budget panels, and starter prompt chips.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: New chat button in the top-right header of RestoApp Assistant.
+    target: New chat button
+    success_criteria: Frames the New chat control cleanly.
+    x: 1288
+    'y': 98
+    width: 110
+    height: 40
+    label: Reset session
+  - type: rect
+    description: Natural-language prompt composer with file attachment and send controls.
+    target: Message composer box
+    success_criteria: Frames the rounded message input box cleanly.
+    x: 504
+    'y': 428
+    width: 676
+    height: 102
+    label: Ask about restaurant data
+  - type: rect
+    description: One-click starter prompts for orders and MCP tools.
+    target: Quick prompt chips
+    success_criteria: Frames the three starter query chips.
+    x: 608
+    'y': 618
+    width: 468
+    height: 94
+    label: Starter data queries

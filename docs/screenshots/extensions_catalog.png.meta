@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/modules/catalog
+Path: Sidebar -> Store -> Extensions -> Install module
+Description: Marketplace module catalog with search, group and tag filters, and one-click Install buttons.
+
+Annotation:
+- Search, group, and tag filter bar
+- Marketplace module cards with version and Install button
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

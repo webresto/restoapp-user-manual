@@ -1,0 +1,26 @@
+input: admin_group_permissions.ru.png
+description: >-
+  Редактирование группы Marketer в разделе «Система -> Группы»: токены доступа по разделам и глобальные права
+  ролей.
+annotation_goal: Выделить права доступа к разделам админки и глобальные разрешения ролей.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Токены доступа к разделам (Каталог, Заказы, ИИ-ассистент, Уведомления, Маркетинг, Отчёты, Магазин).
+    target: Department permission blocks
+    success_criteria: Охватывает группы разрешений по разделам системы.
+    x: 266
+    'y': 486
+    width: 856
+    height: 396
+    label: Доступ к разделам и ИИ
+  - type: rect
+    description: Глобальные права ролей Operator и Marketer.
+    target: Global role permissions block
+    success_criteria: Обрамляет колонку глобальных разрешений ролей.
+    x: 1134
+    'y': 486
+    width: 260
+    height: 304
+    label: Права ролей

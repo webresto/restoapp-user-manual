@@ -1,0 +1,9 @@
+URL: http://127.0.0.1:42885/admin/model/dish/edit/c1f515f9-0b34-4f08-9c23-5210e4f00dca
+Path: Platform -> Products -> Edit dish
+Description: Dish form with the SKU, description, ingredients, and Save button.
+
+Annotation:
+- SKU and description inputs
+
+Masking:
+- The dish UUID was replaced in the DOM with UUID-MASKED.

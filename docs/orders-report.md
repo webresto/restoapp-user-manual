@@ -1,27 +1,31 @@
 # 📊 Orders Report
 
-The Orders Report provides a summary of orders for a selected period, broken down by platform and status.
+The **Orders Report** summarizes order volume, status outcomes, and revenue for a selected period, grouped by order source (`orderedOnPlatform` / [Sales Channels](sales-channels.md)).
 
-Path: **Sidebar → Reports → Orders Report**
+Path: **Sidebar → Reports → Orders Report** (`/admin/orders-report`)
 
-## 📅 Period Selection
+---
 
-Use the **‹ ›** arrows to navigate months, or set a custom **From / To** date range and click **Apply**.
+## 📅 Period selection
 
-## 📈 Summary Table
+Use the **`‹` / `›`** arrows to step between months, or pick a custom **From / To** date range and click **Apply** (and **`↺`** to reload live figures).
 
-Each row represents a platform (order source). The **Total** row at the bottom aggregates all platforms.
+---
+
+## 📈 Summary table
+
+Each row represents an order platform (`web`, `mobile-app`, `telegram`, etc., matching keys and runtime platforms configured in [Sales Channels](sales-channels.md)), with an aggregated **Total** row at the bottom.
 
 ![Orders Report](screenshots/orders_report.png)
-*Figure 1: Orders Report for June showing totals by status.*
+*Figure 1: Orders Report broken down by platform and order status.*
 
 | Column | Description |
 |--------|-------------|
-| **Platform** | Order source name, or `—` if unset |
-| **Total** | Total number of orders |
-| **Revenue** | Total revenue |
-| **Ordered** | Orders placed but not yet confirmed |
-| **Cooking** | Orders in preparation |
-| **On the way** | Orders out for delivery |
-| **Done** | Completed orders |
-| **Rejected** | Cancelled orders |
+| **Platform** | Order source (`orderedOnPlatform`), or `—` when unset |
+| **Total** | Total orders placed in the selected range |
+| **Revenue** | Aggregated order revenue |
+| **Ordered** | Confirmed orders awaiting preparation (`ORDER`) |
+| **Cooking** | Orders currently in kitchen preparation (`COOKING`) |
+| **On the way** | Orders dispatched with a courier (`ON_THE_WAY`) |
+| **Done** | Completed orders (`DONE`) |
+| **Rejected** | Cancelled / rejected orders (`REJECT`) |

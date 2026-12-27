@@ -1,0 +1,24 @@
+input: extensions_installed.ru.png
+description: Страница «Установленные расширения» со списком установленных модулей и их версиями.
+annotation_goal: Показать кнопку перехода в каталог Marketplace и список установленных расширений.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Кнопка перехода к установке модулей из каталога Marketplace.
+    target: Установить модуль button top-right
+    success_criteria: Прямоугольник аккуратно обрамляет кнопку «Установить модуль».
+    x: 1105
+    'y': 94
+    width: 183
+    height: 46
+    label: Каталог Marketplace
+  - type: rect
+    description: Список установленных расширений с версиями и кнопками удаления.
+    target: Installed extensions card list
+    success_criteria: Прямоугольник охватывает карточку со списком расширений.
+    x: 398
+    'y': 194
+    width: 890
+    height: 445
+    label: Модули и версии

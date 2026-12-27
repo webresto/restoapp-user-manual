@@ -1,130 +1,98 @@
 # 🎟️ Marketing
 
-The **Marketing** section replaces the old raw tables for discounts with two guided
-managers — **Promo codes** and **Promotions** — so you can configure offers with forms
-instead of editing JSON.
+The **Marketing** section provides two form-driven workspaces — **Promo codes** and **Promotions** — so marketers can launch discounts and gift campaigns, track usage analytics, and pause offers immediately without editing raw JSON.
 
 Path: **Sidebar → Marketing**
 
-> A **promo code** does nothing on its own. It activates the **promotions** linked to it
-> when a customer enters the code at checkout. Create the promotion first, then create a
-> code that points to it.
+> A **promo code** does nothing on its own: it activates the **promotions** linked to it when entered in a cart. Create the promotion first, then create a promo code pointing to it.
 
 ---
 
 ## 🏷️ Promo codes
 
-Path: **Sidebar → Marketing → Promo codes**
+Path: **Sidebar → Marketing → Promo codes** (`/admin/promocodes-manager`)
 
 The page has three tabs: **Dashboard**, **Promo codes**, and **Activity**.
 
 ### Dashboard
 
-<figure>
-  <div class="annotated-screenshot" data-annotation-config="screenshots/marketing_promocodes_dashboard.en.annotate.yml">
-    <img src="screenshots/marketing_promocodes_dashboard.png" alt="Promo codes dashboard" loading="lazy">
+<figure markdown="1">
+  <div class="annotated-screenshot" data-annotation-config="../screenshots/marketing_promocodes_dashboard.en.annotate.yml" markdown="1">
+![Promo codes dashboard](screenshots/marketing_promocodes_dashboard.png){ loading=lazy }
   </div>
-  <figcaption>The Promo codes Dashboard — KPI cards, charts, and the date-range selector.</figcaption>
+  <figcaption>Figure 1: Promo codes Dashboard — 7/30/90-day KPI cards, daily applications chart, and top codes.</figcaption>
 </figure>
 
-Pick a range (**7 / 30 / 90 days**) and **Refresh** to reload. The cards summarise the period:
+Pick a range (**7 / 30 / 90 days**) and click **Refresh**:
 
 | Card | Meaning |
 |------|---------|
-| **Active codes** | Codes currently usable, out of the total |
-| **Applications** | Orders that used a promo code in the period |
-| **Total discount** | Sum of discounts granted |
-| **Average discount** | Discount per application |
+| **Active codes** | Currently active and enabled codes out of total codes |
+| **Applications** | Orders that applied a promo code during the period |
+| **Total discount** | Total discount value granted |
+| **Average discount** | Mean discount per application |
 
-Below the cards: an **Applications over time** bar chart (hover a day for exact figures), a
-**Top promo codes** ranking, and an **Application status** breakdown (applied vs invalid).
+Below the KPI row: **Applications over time**, **Top promo codes**, and **Application status** (*Applied* vs *Invalid*).
 
-### Promo codes list
+### Promo codes list & editor (v2.5 updates)
 
-![Promo codes list](screenshots/marketing_promocodes_list.png)
-*The promo codes list with search, status and binding filters.*
+![Promo codes list and editor in v2.5](screenshots/marketing_promocodes_list.png)
+*Figure 2: Promo codes list and editor in RestoApp 2.5 — Availability filter, Disabled status badge, and immediate Enable toggle.*
 
-- **Search** by code, description, or linked promotion.
-- **Status** filter: *All / Active / Scheduled / Expired*.
-- **Binding** filter: *All / With promotions / Without promotions*.
-- **+ Promo code** creates a new code.
-
-### Creating / editing a code
+- **Search & filters** — filter by code/description/promotion, **Status** (*All statuses / Active / Disabled / Scheduled / Expired*), **Availability** (*All availability / Enabled / Disabled*), and **Binding** (*With promotions / Without promotions*).
+- **Direct deep-links** — each code can be opened directly via `/admin/promocodes-manager#id/<id>` or `#code/<code>`.
 
 | Field | Description |
 |-------|-------------|
-| **Code** | What the customer types at checkout (letters and digits). Press **Generate** for a random code; availability is checked as you type — a code already in use is rejected. |
-| **Description** *(required)* | Shown to the operator and stored on the order. |
-| **Type** | *Static* (one fixed code). *Generated / Serial / External* are coming soon. |
-| **Linked promotions** | The promotions this code activates. A summary of what each grants is shown below the picker. |
-| **Validity period** | **Start / End date** — leave empty for no limit. |
-| **Advanced** | **External ID**, **Prefix**, a fine-grained **Schedule** (work-time), and a **Custom data (JSON)** field. |
+| **Code** | Entered by the guest at checkout (letters and digits). Automatically trimmed and **normalized to uppercase**; click **Generate** for a random unique code. |
+| **Promo code is enabled** | **New in v2.5:** master switch (`enable`). Switching a code off takes effect immediately — disabled codes cannot be applied to new or existing carts. |
+| **Description** *(required)* | Operator note stored on the order when the code is redeemed. |
+| **Type** | *Static (one code)*. (*Generated / Serial / External* reserved for future releases.) |
+| **Linked promotions** | One or more promotions activated by this code, with an instant summary of each promotion's effect. |
+| **Validity period** | Optional **Start / End date** bounds. |
+| **Advanced** | **External ID**, uppercase **Prefix**, visual **Schedule** (`workTime`), and **Custom data (JSON)**. |
 
-Use **Save** to store, **Duplicate** to clone an existing code into a new draft, and
-**Delete** to remove it (already-issued codes stop working).
+Use **Save** to apply changes, **Duplicate** to clone a code into a new draft, or **Delete** to remove it permanently.
 
 ### Activity
 
 ![Promo code activity](screenshots/marketing_promocodes_activity.png)
-*The Activity log of orders where a promo code was entered.*
+*Figure 3: Activity log of orders where a promo code was entered.*
 
-Every order where a promo code was entered, with **date/time, code, order, discount,** and
-**status** (*Applied* / *Invalid*). Click a row to expand the promotion state and open the
-order. Search by code or order number and filter by status.
+Lists every order with a promo code (**date/time, code, order link, discount, and Applied / Invalid status**). Click any row to inspect the recorded promotion state.
 
 ---
 
 ## 🔖 Promotions
 
-Path: **Sidebar → Marketing → Promotions**
+Path: **Sidebar → Marketing → Promotions** (`/admin/promotions-manager`)
 
-There are two kinds of promotion:
+RestoApp supports two promotion kinds:
 
-- **Programmed** — defined in code/a module. **View-only**: you can change only **Enable**
-  and **Priority**, not the discount itself.
-- **Configured** — created here and edited with a full form.
+- **Configured** — created and edited directly in the admin panel with a guided form (plus an optional **Form / JSON** toggle for inspection).
+- **Programmed** — registered in code by a module; **view-only** except for **Enabled** and **Priority**.
 
 ![Promotions list](screenshots/marketing_promotions_list.png)
-*Promotions grouped into Configured and Programmed, with kind and status filters.*
-
-Filter by kind (**All / Programmed / Configured**), search by name or description, and
-filter by status (**Enabled / Disabled**). Each card shows the discount summary and badges
-(Configured/Programmed, Stacks/Exclusive, Storefront, 🎁 Gift).
+*Figure 4: Promotions list with kind and status filters.*
 
 ### Configured promotion form
 
-<figure>
-  <div class="annotated-screenshot" data-annotation-config="screenshots/marketing_promotions_form.en.annotate.yml">
-    <img src="screenshots/marketing_promotions_form.png" alt="Configured promotion form" loading="lazy">
+<figure markdown="1">
+  <div class="annotated-screenshot" data-annotation-config="../screenshots/marketing_promotions_form.en.annotate.yml" markdown="1">
+![Configured promotion form](screenshots/marketing_promotions_form.png){ loading=lazy }
   </div>
-  <figcaption>The configured promotion editor — Form / JSON toggle, discount type, Save / Delete.</figcaption>
+  <figcaption>Figure 5: Configured promotion editor — discount rules, exclusions, gift items, and work-time schedule.</figcaption>
 </figure>
 
-| Block | Fields |
-|-------|--------|
-| **Basic** | **Name** *(required)*, **Description** *(required)*, **Concepts** (storefronts/menus; empty = origin), **Enabled** toggle, **Priority (sort order)** — lower applies earlier. |
-| **Discount** | **Percentage** or **Fixed amount**, plus the **Amount**. |
-| **Applies to** | **Whole cart** or **Selected items** (pick **Groups** and **Dishes**). **Delivery method** (Delivery / Self-service; leave both off for any). **Do not apply to modifiers**. **Exclusions** — excluded groups and dishes. |
-| **Behaviour** | **Compatibility** — *Stacks with others* or *Exclusive* (exclusive applies alone, first). **Show in storefront / API** — lets the client display the discount. |
-| **Gift & conditions** | **Minimum basket for promo code** (₽, only checked when applied via a code). **Add gift items** toggle → **Gift threshold** and **Gift items** with a quantity each. Gifts are auto-added once the basket reaches the threshold and removed if it drops below. |
-| **Schedule** | Work-time editor; leave empty for always-on. |
-| **Summary** | A plain-language preview of the configured offer. |
-| **Advanced** | **External ID** and **Badge** (read-only). |
+| Block | Fields & v2.5 behavior |
+|-------|------------------------|
+| **Basic** | **Name** *(required)*, **Description** *(required)*, **Concepts** (empty = `origin`), **Enabled** switch, and **Priority (sort order)** (lower runs earlier). |
+| **Discount** | **Percentage** or **Fixed amount** and **Amount**. |
+| **Applies to** | **Whole cart** or **Selected items** (**Groups** and **Dishes**), **Delivery method** (*Delivery / Self-service*; leave both off for any), **Do not apply to modifiers** (`excludeModifiers` — discounts only base dish prices, excluding modifier add-ons), and **Exclusions**. |
+| **Dish status warnings** | **New in v2.5:** picked target, excluded, or gift dishes automatically display a **`⚠ deleted / disabled / not for sale / hidden / out of stock`** badge if their catalog state would prevent the offer or gift from working as expected. |
+| **Behaviour** | **Compatibility** (*Stacks with others* vs *Exclusive* — exclusive promotions run first and stop further stacking) and **Show in storefront / API** (`isPublic`). |
+| **Gift & conditions** | **Minimum basket for promo code**, **Add gift items** toggle → **Gift threshold** and **Gift items** with quantities (auto-added when eligible basket total reaches the threshold, and checked against live dish availability). |
+| **Schedule & Summary** | Visual **Work Time** schedule editor and a plain-language **Summary** preview of the offer. |
 
-A **Form / JSON** toggle (for existing records) shows the raw stored object for reference.
-**Save** stores changes; **Delete** soft-deletes the promotion and turns it off.
-
-### Programmed promotion detail
-
-<!-- screenshot pending: no Programmed promotions exist in this instance to capture -->
-
-A read-only overview (description, discount, concepts, compatibility, storefront, external
-ID). You may toggle **Enable** and adjust **Priority** only.
-
----
-
-## 📱 Mobile
-
-Both managers are responsive. On a phone the list and the editor are shown one at a time:
-open an item to edit it, then use **← Back** to return to the list. Tables (the Activity
-log) become stacked cards.
+> [!TIP]
+> For hidden promo gifts (items that should never be bought separately in the menu), keep the dish **Enabled** (`enable: true`) in [Stock Manager](stock-manager.md) and turn off its storefront **Eye** (`visible: false`). Its chip in the promotion form will note `⚠ hidden`, confirming it is hidden from browsing while remaining valid as an auto-gift.

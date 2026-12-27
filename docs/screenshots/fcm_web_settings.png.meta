@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/firebase-notifications/web
+Path: Notifications -> Notification channels -> Browser push (fcm-web) -> Configure
+Description: FCM Web push (browsers) configuration page with shared Firebase service account JSON upload and public Firebase web config fields including VAPID key.
+
+Annotation:
+- Shared Firebase Service Account JSON upload
+- Public Firebase Web Config and VAPID key fields
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data (no personal data present)

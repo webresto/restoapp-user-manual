@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/dish/edit/c1f515f9-0b34-4f08-9c23-5210e4f00dca
+Path: Платформа -> Продукты -> Margherita Pizza -> Редактировать -> Модификаторы
+Description: Двухуровневый визуальный редактор модификаторов блюда в версии 2.5: выбор категории, правила мин/макс/бесплатно и строки позиций модификаторов.
+
+Masking:
+- Demo environment seeded exclusively with synthetic placeholder data

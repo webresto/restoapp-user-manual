@@ -1,0 +1,24 @@
+input: extensions_catalog.png
+description: Marketplace module catalog with search, group, and tag filters and one-click Install buttons.
+annotation_goal: Highlight the filter toolbar and the installable module cards.
+width: 1440
+height: 900
+annotations:
+  - type: rect
+    description: Filter bar for searching modules by name, group, and tags.
+    target: Search, Group, Tags, and Apply filters row
+    success_criteria: Frames the search and filter inputs without hiding labels.
+    x: 398
+    'y': 242
+    width: 706
+    height: 46
+    label: Search & tag filters
+  - type: rect
+    description: First Marketplace module row showing tags, latest version, and Install button.
+    target: admin-frontend row with Install button
+    success_criteria: Frames the first catalog card and its Install button.
+    x: 398
+    'y': 444
+    width: 890
+    height: 58
+    label: One-click Install

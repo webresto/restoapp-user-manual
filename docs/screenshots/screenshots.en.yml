@@ -6,12 +6,26 @@ items:
   - page: catalog.md
     title: "Product actions"
     image: product_actions.png
+  - page: catalog.md
+    title: "Dish editing form"
+    image: catalog_dish_edit_25.png
+    config: catalog_dish_edit_25.en.annotate.yml
+  - page: catalog.md
+    title: "Modifiers Editor"
+    image: catalog_modifiers_editor.png
+    config: catalog_modifiers_editor.en.annotate.yml
+  - page: catalog.md
+    title: "Tags Editor on a dish"
+    image: catalog_modifiers_tags.png
   - page: orders.md
     title: "Order lookup in Stack mode"
     image: orders_stack.png
   - page: orders.md
     title: "Order lookup in Kanban mode"
     image: orders_kanban.png
+  - page: orders.md
+    title: "Order Logs Viewer"
+    image: orders_logs_viewer.png
   - page: stock-manager.md
     title: "Out of stock"
     image: stock_out_of_stock.png
@@ -30,24 +44,28 @@ items:
   - page: stock-manager.md
     title: "List mode"
     image: stock_list_view.png
-  - page: users-and-groups.md
-    title: "User list"
-    image: platform_users.png
-  - page: users-and-groups.md
-    title: "User action menu"
-    image: user_actions.png
-  - page: users-and-groups.md
-    title: "Group list"
-    image: platform_groups.png
-  - page: users-and-groups.md
-    title: "Permission matrix"
-    image: group_permissions.png
+  - page: sales-channels.md
+    title: "Sales Channels overview"
+    image: sales_channels_overview.png
+    config: sales_channels_overview.en.annotate.yml
+  - page: sales-channels.md
+    title: "Channel editor"
+    image: sales_channels_editor.png
+    config: sales_channels_editor.en.annotate.yml
+  - page: extensions.md
+    title: "Installed Extensions"
+    image: extensions_installed.png
+    config: extensions_installed.en.annotate.yml
+  - page: extensions.md
+    title: "Marketplace Catalog"
+    image: extensions_catalog.png
+    config: extensions_catalog.en.annotate.yml
   - page: marketing.md
     title: "Promo codes dashboard"
     image: marketing_promocodes_dashboard.png
     config: marketing_promocodes_dashboard.en.annotate.yml
   - page: marketing.md
-    title: "Promo codes list"
+    title: "Promo codes list and editor in v2.5"
     image: marketing_promocodes_list.png
   - page: marketing.md
     title: "Promo code activity"
@@ -59,11 +77,59 @@ items:
     title: "Configured promotion form"
     image: marketing_promotions_form.png
     config: marketing_promotions_form.en.annotate.yml
+  - page: users-and-groups.md
+    title: "Admin staff users list"
+    image: admin_users_list.png
+    config: admin_users_list.en.annotate.yml
+  - page: users-and-groups.md
+    title: "Default groups in RestoApp 2.5"
+    image: admin_groups_list.png
+  - page: users-and-groups.md
+    title: "Group permission matrix"
+    image: admin_group_permissions.png
+    config: admin_group_permissions.en.annotate.yml
+  - page: notifications-manager.md
+    title: "Notifications Dashboard"
+    image: notifications_dashboard.png
+    config: notifications_dashboard.en.annotate.yml
+  - page: notifications-manager.md
+    title: "Notification Types and Templates"
+    image: notifications_types.png
+    config: notifications_types.en.annotate.yml
+  - page: notifications-manager.md
+    title: "Notifications Activity and Filters"
+    image: notifications_list.png
+    config: notifications_list.en.annotate.yml
+  - page: notifications-manager.md
+    title: "Notification details"
+    image: notifications_detail.png
   - page: notification-channels.md
     title: "Notification channels list"
     image: notification_channels_list.png
     config: notification_channels_list.en.annotate.yml
+  - page: settings-manager.md
+    title: "Settings Manager secret and ENV protection"
+    image: settings_secret_env.png
+    config: settings_secret_env.en.annotate.yml
+  - page: settings-manager.md
+    title: "Editing a setting with Restart required"
+    image: settings_edit_25.png
   - page: setup-checklist.md
     title: "Setup checklist overview"
     image: setup_checklist_overview.png
     config: setup_checklist_overview.en.annotate.yml
+  - page: orders-report.md
+    title: "Orders Report"
+    image: orders_report.png
+  - page: ai-assistant.md
+    title: "RestoApp Assistant"
+    image: ai_assistant_overview.png
+    config: ai_assistant_overview.en.annotate.yml
+  - page: fcm-settings.md
+    title: "FCM Mobile push settings"
+    image: fcm_mobile_settings.png
+    config: fcm_mobile_settings.en.annotate.yml
+  - page: fcm-settings.md
+    title: "FCM Web push settings"
+    image: fcm_web_settings.png
+    config: fcm_web_settings.en.annotate.yml
