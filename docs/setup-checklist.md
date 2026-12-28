@@ -1,6 +1,6 @@
 # ✅ Setup Checklist
 
-The **Setup Checklist** tracks the configuration steps required to get a RestoApp 2.5 instance ready for live orders. It evaluates live settings, installed providers, and database records automatically on every visit — without blocking access to the rest of the panel.
+The **Setup Checklist** tracks the configuration steps required to get a RestoApp instance ready for live orders. It evaluates live settings, installed providers, and database records automatically on every visit — without blocking access to the rest of the panel.
 
 Path: **Sidebar → System → Setup checklist** (`/admin/setup-checklist`) or the **Setup checklist** progress tile on the Dashboard.
 

@@ -14,7 +14,7 @@ Use the **`‹` / `›`** arrows to step between months, or pick a custom **From
 
 ## 📈 Summary table
 
-Each row represents an order platform (`web`, `mobile-app`, `telegram`, etc., matching keys and runtime platforms configured in [Sales Channels](sales-channels.md)), with an aggregated **Total** row at the bottom.
+Each row represents an order platform such as `web`, `pwa-ios`, or `app-ios`, as configured in [Sales Channels](sales-channels.md). The **Total** row combines all platforms.
 
 ![Orders Report](screenshots/orders_report.png)
 *Figure 1: Orders Report broken down by platform and order status.*

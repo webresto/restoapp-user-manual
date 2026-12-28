@@ -14,7 +14,7 @@
   <div class="annotated-screenshot" data-annotation-config="../../screenshots/notification_channels_list.ru.annotate.yml" markdown="1">
 ![Список каналов уведомлений](screenshots/notification_channels_list.png){ loading=lazy }
   </div>
-  <figcaption>Рисунок 1: Каналы уведомлений в RestoApp 2.5 — статус настройки, тумблер включения, вес, стоимость и переключатель «Финальный канал».</figcaption>
+  <figcaption>Рисунок 1: Каналы уведомлений — статус настройки, тумблер включения, вес, стоимость и переключатель «Финальный канал».</figcaption>
 </figure>
 
 Для каждого зарегистрированного канала отображаются:

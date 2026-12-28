@@ -1,35 +1,30 @@
 input: sales_channels_overview.png
 description: >-
-  Sales Channels page in RestoApp 2.5 showing Marketplace link, provider-backed channel card, and country
-  recommendations.
-annotation_goal: Show the Marketplace providers button, channel provider notice & action, and country recommendations.
-width: 1440
-height: 900
+  Sales Channels for an English-language project in Vietnam. The page shows the configured website, the
+  Marketplace shortcut and regional recommendations including Facebook page / Messenger.
+annotation_goal: Show where to open Marketplace and find channel recommendations for the project country.
 annotations:
   - type: rect
-    description: Link to browse all sales-channel provider modules in the Marketplace.
-    target: All sales channels in marketplace button
-    success_criteria: Frames the top-right Marketplace button.
-    x: 1104
-    'y': 114
-    width: 288
-    height: 42
-    label: Marketplace providers
+    description: Shortcut to Marketplace channel providers.
+    target: All sales channels in marketplace
+    success_criteria: The frame clearly identifies the control without obscuring its text.
+    x: 1100
+    'y': 111
+    width: 293
+    height: 46
   - type: rect
-    description: Provider readiness block with one-click Install provider button and platform tags.
-    target: Main website channel card
-    success_criteria: Frames the configured channel card and its provider notice.
-    x: 318
-    'y': 294
-    width: 344
-    height: 322
-    label: Channel & provider check
+    description: Country-specific recommendations.
+    target: Recommended for VN heading
+    success_criteria: The frame clearly identifies the control without obscuring its text.
+    x: 316
+    'y': 675
+    width: 230
+    height: 38
   - type: rect
-    description: Country-specific channel suggestions with Marketplace search links.
-    target: Recommended for RU section
-    success_criteria: Frames the Recommended for RU panel at the bottom.
-    x: 298
-    'y': 678
-    width: 1094
-    height: 212
-    label: Recommended
+    description: Facebook page / Messenger is suggested for Vietnam.
+    target: Facebook page / Messenger recommendation card
+    success_criteria: The frame clearly identifies the control without obscuring its text.
+    x: 669
+    'y': 743
+    width: 350
+    height: 142

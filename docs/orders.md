@@ -14,7 +14,7 @@ Path: **Sidebar → Orders → Current Orders** (`/admin/order-kanban`)
 ![Order lookup in Stack mode](screenshots/orders_stack.png)
 *Figure 1: Current orders in Stack (list) mode with status filter counters and live stream badge.*
 
-**Toolbar controls in RestoApp 2.5:**
+**Toolbar controls**
 
 - **Search** — instant filter by order ID / short ID, customer name, phone number, or comment.
 - **Board period** — defaults to **Today** (since local midnight in the restaurant's configured timezone `TZ`), or switch to rolling windows of **1h / 3h / 6h / 12h / 24h**.
@@ -38,7 +38,7 @@ Path: **Sidebar → Orders → Current Orders** (`/admin/order-kanban`)
 6. **Rejected (`REJECT`)** — cancelled or rejected order.
 
 > [!NOTE]
-> In RestoApp 2.5, scheduled order times (`date`) are validated against the **restaurant's timezone (`TZ`)**, not the server OS clock. If a guest leaves a cart idle until the chosen order time has already passed, the expired timestamp is automatically cleared so stale pre-order times cannot reach the kitchen.
+> Scheduled order times (`date`) are validated against the **restaurant's timezone (`TZ`)**, not the server OS clock. If a guest leaves a cart idle until the chosen order time has already passed, the expired timestamp is automatically cleared so stale pre-order times cannot reach the kitchen.
 
 ---
 
@@ -47,7 +47,7 @@ Path: **Sidebar → Orders → Current Orders** (`/admin/order-kanban`)
 For deep troubleshooting (promo calculations, payment callbacks, RMS delivery acknowledgments, or custom Node-RED hooks), open **Sidebar → Platform → Orders** (`/admin/model/order`) and click **Edit** on any order.
 
 ![Order Logs Viewer](screenshots/orders_logs_viewer.png)
-*Figure 3: Built-in Order Logs Viewer in RestoApp 2.5 — level pills, module filter, search, and log download.*
+*Figure 3: Order Logs Viewer — level pills, module filter, search, and log download.*
 
 The **Order logs** control provides:
 

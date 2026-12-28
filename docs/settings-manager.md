@@ -12,7 +12,7 @@ Path: **Sidebar → System → Settings** (`/admin/settings-manager`, supports d
   <div class="annotated-screenshot" data-annotation-config="../screenshots/settings_secret_env.en.annotate.yml" markdown="1">
 ![Settings Manager secret and ENV protection](screenshots/settings_secret_env.png){ loading=lazy }
   </div>
-  <figcaption>Figure 1: Settings Manager in RestoApp 2.5 — searchable list, Export/Import buttons, and a Secret setting pinned via ENV.</figcaption>
+  <figcaption>Figure 1: Settings Manager — searchable list, Export/Import buttons, and a Secret setting pinned via ENV.</figcaption>
 </figure>
 
 The left panel lists every registered setting with live search by **key**, **title**, or **module**. Badges on each item and in the editor header indicate how the setting behaves:
@@ -55,7 +55,7 @@ Use the buttons at the top of the left panel to back up or migrate configuration
 
 ## 🔐 Cart Only for Signed-in Users
 
-This setting is available in newer builds. RestoApp 2.5 does not include it.
+This setting is available in releases newer than the one covered by this guide.
 
 The `REQUIRE_AUTH_FOR_CART` setting (`boolean`, off by default).
 

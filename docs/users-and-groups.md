@@ -1,6 +1,6 @@
 # 👥 Users and Groups (Access Permissions)
 
-RestoApp 2.5 separates **administrative staff accounts** (who sign in to `/admin`) from **storefront customers** (guests who place food orders). Staff accounts and role-based permission groups are managed under the **System** sidebar section.
+RestoApp separates **administrative staff accounts** (who sign in to `/admin`) from **storefront customers** (guests who place food orders). Staff accounts and role-based permission groups are managed under the **System** sidebar section.
 
 Path: **Sidebar → System → Users** (`/admin/model/User`) and **Sidebar → System → Groups** (`/admin/model/Group`)
 
@@ -26,11 +26,11 @@ Click **`+ create`** to register a new staff member, or open the row action menu
 
 ---
 
-## 🛡️ Access groups & default v2.5 roles (`System → Groups`)
+## 🛡️ Access groups & default roles (`System → Groups`)
 
-Instead of granting checkboxes user by user, RestoApp organizes permissions into **Groups**. On first boot, RestoApp 2.5 automatically creates two ready-to-use operational groups:
+Instead of granting checkboxes user by user, RestoApp organizes permissions into **Groups**. On first boot, RestoApp automatically creates two ready-to-use operational groups:
 
-![Default groups in RestoApp 2.5](screenshots/admin_groups_list.png)
+![Default groups](screenshots/admin_groups_list.png)
 *Figure 2: Pre-seeded `Operator` and `Marketer` groups under System → Groups.*
 
 | Default group | Pre-configured access |
@@ -48,7 +48,7 @@ Open any group and choose **Edit** to assign **Members** and toggle permissions 
   <div class="annotated-screenshot" data-annotation-config="../screenshots/admin_group_permissions.en.annotate.yml" markdown="1">
 ![Group permission matrix](screenshots/admin_group_permissions.png){ loading=lazy }
   </div>
-  <figcaption>Figure 3: Department-grouped module permissions, AI assistant access, and Global role permissions in RestoApp 2.5.</figcaption>
+  <figcaption>Figure 3: Department-grouped module permissions, AI assistant access, and global role permissions.</figcaption>
 </figure>
 
 ### 1. Section & module tokens

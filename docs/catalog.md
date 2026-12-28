@@ -1,6 +1,6 @@
 # 🥗 Catalog & Dish Management
 
-This section covers managing categories, dishes, hierarchy, and the visual RestoApp 2.5 editors for modifiers, tags, and operating hours.
+This section covers managing categories, dishes, hierarchy, and the visual editors for modifiers, tags, and operating hours.
 
 Paths: **Sidebar → Catalog → Products** (or **Store → Catalog**) for the category tree, and **Sidebar → Platform → Products** (`/admin/model/dish`) for tabular search and editing.
 
@@ -51,9 +51,9 @@ Opening a dish (from the tree or via **Platform → Products**) brings up the fu
 
 ---
 
-## 🧩 Visual editors in RestoApp 2.5
+## 🧩 Visual editors
 
-RestoApp 2.5 replaces raw JSON fields on dishes, groups, and places with three dedicated visual controls:
+Dishes, groups, and places have three visual editors for modifiers, tags, and operating hours.
 
 ### 1. Two-level Modifiers Editor
 

@@ -1,6 +1,6 @@
 # 📡 Notification Channels
 
-The **Notification Channels** page configures *how* notifications are delivered — mobile push, browser web push, SMS, email, Telegram/MAX bots, and other Marketplace adapters — as well as their waterfall priority, per-message cost, and escalation termination rules.
+The **Notification Channels** page configures delivery through mobile push, browser push, SMS, email, and Marketplace adapters. It also controls delivery priority, per-message cost, and when escalation stops.
 
 Path: **Sidebar → Notifications → Notification channels** (`/admin/notification-channels`)
 
@@ -14,7 +14,7 @@ Path: **Sidebar → Notifications → Notification channels** (`/admin/notificat
   <div class="annotated-screenshot" data-annotation-config="../screenshots/notification_channels_list.en.annotate.yml" markdown="1">
 ![Notification channels list](screenshots/notification_channels_list.png){ loading=lazy }
   </div>
-  <figcaption>Figure 1: Notification channels in RestoApp 2.5 — readiness status, enabled switch, weight, cost, and Final channel (stop escalation).</figcaption>
+  <figcaption>Figure 1: Notification channels — readiness status, enabled switch, weight, cost, and Final channel (stop escalation).</figcaption>
 </figure>
 
 Each registered transport displays:
@@ -39,7 +39,7 @@ Click **Refresh channels** (top right) to re-read registered adapters, or instal
 
 When a notification type uses the **Waterfall** strategy and escalates on **unread** (`escalateBy: read`), RestoApp waits `NOTIFICATION_UNREAD_ESCALATION_MINUTES` after a delivery and, if the recipient has not opened the notification, escalates to the next channel (typically a paid SMS fallback).
 
-Some transports — such as Telegram, MAX, or email — deliver messages reliably **without sending read receipts back to RestoApp**. Turn **Final channel** **on** for those channels: as soon as delivery through a final channel succeeds, the notification is marked `escalationExhausted` and no duplicate paid SMS is sent later.
+Some channels, such as email, can deliver a message without sending a read receipt back to RestoApp. Turn on **Final channel** for those channels. When delivery through a final channel succeeds, RestoApp marks the notification `escalationExhausted` and skips the SMS fallback.
 
 ---
 

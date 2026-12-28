@@ -1,5 +1,5 @@
 site_name: RestoApp User Manual
-site_description: RestoApp 2.5 administration system user manual
+site_description: User manual for the RestoApp admin panel
 site_author: RestoApp Team
 
 theme:
@@ -59,8 +59,8 @@ plugins:
         - locale: ru
           name: Русский
           build: true
-          site_name: RestoApp Руководство пользователя
-          site_description: Руководство пользователя системы администрирования RestoApp 2.5
+          site_name: Руководство пользователя RestoApp
+          site_description: Руководство пользователя админ-панели RestoApp
           nav:
             - 'Разделы системы':
                 - 'Главная': index.md

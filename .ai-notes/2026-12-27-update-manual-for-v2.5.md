@@ -54,3 +54,9 @@ Performed visual calibration passes to eliminate label overlaps and correct offs
 - Added new chapters `docs/extensions(.ru).md` and `docs/ai-assistant(.ru).md`.
 - Updated `index`, `catalog`, `stock-manager`, `orders`, `sales-channels`, `marketing`, `users-and-groups`, `notifications-manager`, `notification-channels`, `settings-manager`, `setup-checklist`, `orders-report`, `fcm-settings` (EN & RU), `mkdocs.yml`, `README.md`, and `screenshots.{en,ru}.yml`.
 - Fixed broken `<figure>` image and `data-annotation-config` paths in English pages (`<figure markdown="1">` and `../screenshots/...`). Built both locales with `mkdocs build --strict`. Chromium checked 30 pages, 74 article images, 46 SVG overlays, and the language links on every page. The theme issued optional per-page sitemap probes that returned 404 with the local static server.
+
+## Follow-up on version labeling and channel examples (2026-12-28)
+
+- Moved the release number to a single line below the title on each homepage. The rest of the published text uses the generic guide name.
+- Recaptured the English Sales Channels overview at 1440×900 on the release image with an English admin locale and `COUNTRY_ISO=VN`. The frame highlights the Marketplace shortcut, country heading and Facebook page / Messenger recommendation. The recommendation is labeled **Coming soon** in the UI. The Russian guide uses its original `RU` screenshot, including MAX.
+- Checked the rendered article text and regional screenshot files through the HTTPS preview on port 4200.

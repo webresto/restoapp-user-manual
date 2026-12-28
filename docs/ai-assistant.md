@@ -1,6 +1,6 @@
 # 🤖 RestoApp Assistant
 
-**RestoApp Assistant** (powered by OpenHarness) is the built-in streaming AI data assistant in RestoApp 2.5. It lets administrators and authorized staff ask questions about live restaurant data — orders, menu items, promotions, settings, and MCP tools — in natural language without writing SQL or navigating multiple tables.
+**RestoApp Assistant** (powered by OpenHarness) is the built-in streaming AI data assistant in RestoApp. It lets administrators and authorized staff ask questions about live restaurant data — orders, menu items, promotions, settings, and MCP tools — in natural language without writing SQL or navigating multiple tables.
 
 Path: **Sidebar → Tools → RestoApp Assistant** (`/admin/openharness-agent`) or the **AI assistant** icon in the top header bar.
 

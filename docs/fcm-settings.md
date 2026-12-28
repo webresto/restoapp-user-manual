@@ -1,13 +1,13 @@
 # 🔥 FCM Settings (Mobile & Browser Push)
 
-RestoApp 2.5 ships with built-in Firebase Cloud Messaging (FCM) support providing two distinct delivery transports that share a single Firebase Admin service account key:
+RestoApp includes built-in Firebase Cloud Messaging (FCM) support providing two distinct delivery transports that share a single Firebase Admin service account key:
 
 - **`fcm-mobile`** — push notifications for native **iOS and Android** apps (`/admin/firebase-notifications/mobile`).
 - **`fcm-web`** — **Browser web push** notifications for desktop and mobile browsers (`/admin/firebase-notifications/web`).
 
 How to open: **Sidebar → Notifications → Notification channels →** click **Configure →** next to **Mobile push (`fcm-mobile`)** or **Browser push (`fcm-web`)**.
 
-> **Known issue in RestoApp 2.5.** Both configuration pages can display `window.axios is not a function` when loading. If you see this error, contact your RestoApp administrator before changing the FCM settings. The screenshots show the forms after a successful load.
+> **Known issue in this release.** Both configuration pages can display `window.axios is not a function` when loading. If you see this error, contact your RestoApp administrator before changing the FCM settings. The screenshots show the forms after a successful load.
 
 ---
 

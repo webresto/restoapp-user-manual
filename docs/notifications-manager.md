@@ -1,6 +1,6 @@
 # 🔔 Notifications Manager
 
-In RestoApp 2.5, the **Notifications Manager** combines analytics, event-driven notification rules and templates, channel routing, manual dispatches, event testing, and full delivery history in a single four-tab workspace.
+The **Notifications Manager** combines analytics, event-driven notification rules and templates, channel routing, manual dispatches, event testing, and full delivery history in a single four-tab workspace.
 
 Path: **Sidebar → Notifications → Notifications** (`/admin/notifications-manager`)
 

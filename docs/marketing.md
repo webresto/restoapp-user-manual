@@ -34,10 +34,10 @@ Pick a range (**7 / 30 / 90 days**) and click **Refresh**:
 
 Below the KPI row: **Applications over time**, **Top promo codes**, and **Application status** (*Applied* vs *Invalid*).
 
-### Promo codes list & editor (v2.5 updates)
+### Promo codes list & editor
 
-![Promo codes list and editor in v2.5](screenshots/marketing_promocodes_list.png)
-*Figure 2: Promo codes list and editor in RestoApp 2.5 — Availability filter, Disabled status badge, and immediate Enable toggle.*
+![Promo codes list and editor](screenshots/marketing_promocodes_list.png)
+*Figure 2: Promo codes list and editor — Availability filter, Disabled status badge, and immediate Enable toggle.*
 
 - **Search & filters** — filter by code/description/promotion, **Status** (*All statuses / Active / Disabled / Scheduled / Expired*), **Availability** (*All availability / Enabled / Disabled*), and **Binding** (*With promotions / Without promotions*).
 - **Direct deep-links** — each code can be opened directly via `/admin/promocodes-manager#id/<id>` or `#code/<code>`.
@@ -45,7 +45,7 @@ Below the KPI row: **Applications over time**, **Top promo codes**, and **Applic
 | Field | Description |
 |-------|-------------|
 | **Code** | Entered by the guest at checkout (letters and digits). Automatically trimmed and **normalized to uppercase**; click **Generate** for a random unique code. |
-| **Promo code is enabled** | **New in v2.5:** master switch (`enable`). Switching a code off takes effect immediately — disabled codes cannot be applied to new or existing carts. |
+| **Promo code is enabled** | Master switch (`enable`). Switching a code off takes effect immediately — disabled codes cannot be applied to new or existing carts. |
 | **Description** *(required)* | Operator note stored on the order when the code is redeemed. |
 | **Type** | *Static (one code)*. (*Generated / Serial / External* reserved for future releases.) |
 | **Linked promotions** | One or more promotions activated by this code, with an instant summary of each promotion's effect. |
@@ -84,12 +84,12 @@ RestoApp supports two promotion kinds:
   <figcaption>Figure 5: Configured promotion editor — discount rules, exclusions, gift items, and work-time schedule.</figcaption>
 </figure>
 
-| Block | Fields & v2.5 behavior |
+| Block | Fields & behavior |
 |-------|------------------------|
 | **Basic** | **Name** *(required)*, **Description** *(required)*, **Concepts** (empty = `origin`), **Enabled** switch, and **Priority (sort order)** (lower runs earlier). |
 | **Discount** | **Percentage** or **Fixed amount** and **Amount**. |
 | **Applies to** | **Whole cart** or **Selected items** (**Groups** and **Dishes**), **Delivery method** (*Delivery / Self-service*; leave both off for any), **Do not apply to modifiers** (`excludeModifiers` — discounts only base dish prices, excluding modifier add-ons), and **Exclusions**. |
-| **Dish status warnings** | **New in v2.5:** picked target, excluded, or gift dishes automatically display a **`⚠ deleted / disabled / not for sale / hidden / out of stock`** badge if their catalog state would prevent the offer or gift from working as expected. |
+| **Dish status warnings** | Selected target, excluded, or gift dishes automatically display a **`⚠ deleted / disabled / not for sale / hidden / out of stock`** badge if their catalog state would prevent the offer or gift from working as expected. |
 | **Behaviour** | **Compatibility** (*Stacks with others* vs *Exclusive* — exclusive promotions run first and stop further stacking) and **Show in storefront / API** (`isPublic`). |
 | **Gift & conditions** | **Minimum basket for promo code**, **Add gift items** toggle → **Gift threshold** and **Gift items** with quantities (auto-added when eligible basket total reaches the threshold, and checked against live dish availability). |
 | **Schedule & Summary** | Visual **Work Time** schedule editor and a plain-language **Summary** preview of the offer. |
