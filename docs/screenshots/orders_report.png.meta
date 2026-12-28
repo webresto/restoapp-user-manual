@@ -1,11 +1,7 @@
-URL: http://localhost:42880/admin/orders-report
-Path: Sidebar -> Reports -> Orders Report
-Description: Отчёт по заказам за выбранный период. Показывает сводную таблицу по платформам с количеством и выручкой, разбивкой по статусам (Ordered, Cooking, On the way, Done, Rejected).
-
-Annotation:
-- Навигация по месяцам: стрелки и поля From/To с кнопкой Apply
-- Таблица с колонками Platform, Total, Revenue и статусами
-- Итоговая строка Total внизу
+URL: http://127.0.0.1:42885/admin/orders-report
+Path: Open orders report
+Description: RestoApp 2.5 orders report (en), using synthetic demonstration data.
 
 Masking:
-- Нет персональных данных
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

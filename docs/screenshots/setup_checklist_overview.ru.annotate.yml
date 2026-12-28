@@ -1,22 +1,14 @@
 input: setup_checklist_overview.ru.png
+description: Progress / Прогресс
+annotation_goal: Прогресс настройки
 width: 1440
 height: 900
 annotations:
-  - type: rect
-    x: 298
-    y: 182
-    width: 362
-    height: 26
-    label: "Сводка прогресса"
-  - type: rect
-    x: 1298
-    y: 180
-    width: 112
-    height: 28
-    label: "Показать скрытые"
-  - type: rect
-    x: 1288
-    y: 286
-    width: 112
-    height: 28
-    label: "Перейти к настройке"
+- type: rect
+  description: Прогресс настройки
+  target: Прогресс настройки
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 275
+  y: 172
+  width: 1136
+  height: 136

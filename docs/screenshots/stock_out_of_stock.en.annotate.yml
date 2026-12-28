@@ -1,13 +1,14 @@
 input: stock_out_of_stock.png
-width: 2048
-height: 1024
+description: Out of stock / Нет в наличии
+annotation_goal: Limited-stock product card
+width: 1440
+height: 900
 annotations:
-  - type: oval
-    x: 383
-    y: 229
-    width: 170
-    height: 56
-  - type: arrow
-    from: [656, 171]
-    to: [528, 241]
-    label: "Stop-list"
+- type: rect
+  description: Limited-stock product card
+  target: Limited-stock product card
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 284
+  width: 354
+  height: 336

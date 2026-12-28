@@ -60,6 +60,7 @@ plugins:
           nav:
             - 'Разделы системы':
                 - 'Главная': index.md
+                - 'Установка и первичная настройка': installation.md
                 - 'Каталог блюд': catalog.md
                 - 'Менеджер склада': stock-manager.md
                 - 'Управление заказами': orders.md
@@ -78,6 +79,7 @@ plugins:
 nav:
   - 'System Sections':
       - 'Home': index.md
+      - 'Installation & First Setup': installation.md
       - 'Product Catalog': catalog.md
       - 'Stock Manager': stock-manager.md
       - 'Order Management': orders.md

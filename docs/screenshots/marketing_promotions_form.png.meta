@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/promotions-manager
-Path: Sidebar -> Marketing -> Promotions -> open a configured promotion
-Description: Configured promotion editor with a Form/JSON toggle and Basic, Discount and Applies-to blocks; Save and Delete actions.
+URL: http://127.0.0.1:42885/admin/promotions-manager
+Path: Open Welcome 15% Off promotion
+Description: RestoApp 2.5 marketing promotions form (en), using synthetic demonstration data.
 
 Annotation:
-- Form / JSON toggle
-- Save / Delete actions
-- Discount type (Percentage / Fixed amount)
+- Form and JSON selector
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

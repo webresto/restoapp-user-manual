@@ -1,8 +1,10 @@
-URL: https://gfcafe.preview.resto.cloud/admin/stock-manager#overview
-Path: Sidebar -> Catalog -> Stock Manager -> "Обзор" tab
-Description: General view of the Stock Manager. Shows groups/categories of products. Supports searching and tab switching between "Нет в наличии" and "Обзор".
+URL: http://127.0.0.1:42885/admin/stock-manager#explore
+Path: Open Explore tab
+Description: RestoApp 2.5 stock overview (en), using synthetic demonstration data.
 
 Annotation:
-- Spotlight over the groups row with the label "Навигация по категориям".
-- Red oval around the "Добавки" category card.
-- Small red oval on the eye icon for the highlighted group to show the visibility toggle.
+- Catalog groups
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

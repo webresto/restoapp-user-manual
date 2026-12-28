@@ -1,0 +1,7 @@
+URL: http://127.0.0.1:42886/admin/init_user
+Path: Fresh local RestoApp 2.5 -> First visit to /admin on a fresh instance; create first administrator with empty login and password fields.
+Description: Initial installation workflow (en); 1440 × 900.
+
+Masking:
+- Synthetic project ID, city and example domain; no real user data.
+- Administrator form photographed before entering credentials.

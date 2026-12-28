@@ -1,16 +1,10 @@
-URL: https://gfcafe.obzor.resto.cloud/admin/sales-channels-manager
-Path: Каналы продаж -> выбрать канал -> Редактировать
-Description: Форма редактирования канала продаж (встроенная панель) с полями Заголовок, Ключ канала, Тип, URL / ссылка, Страны (ISO), блоком «Привязка концепций», переключателями «Разрешить переключение концепций» и «Включён», кнопками «Отмена» / «Сохранить канал».
+URL: http://127.0.0.1:42885/admin/sales-channels-manager
+Path: Open Main website; Edit
+Description: RestoApp 2.5 sales channels editor (ru), using synthetic demonstration data.
 
 Annotation:
-- Заголовок — понятное название канала
-- Ключ канала — стабильный слаг, записывается в orderedOnPlatform
-- Тип — тип канала из каталога
-- URL / ссылка — публичный адрес витрины/бота
-- Страны (ISO) — коды стран через запятую
-- Привязка концепций — какое меню обслуживает канал (пусто = все)
-- Включён — источником заказов являются только включённые каналы
-- Сохранить — сохранение канала
+- Поле платформ
 
 Masking:
-- Не маскировалось — секретных данных на форме нет (ключи ботов хранятся в Настройках)
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

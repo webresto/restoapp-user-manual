@@ -1,13 +1,14 @@
-input: stock_out_of_stock.png
-width: 2048
-height: 1024
+input: stock_out_of_stock.ru.png
+description: Out of stock / Нет в наличии
+annotation_goal: Карточка товара с ограниченным остатком
+width: 1440
+height: 900
 annotations:
-  - type: oval
-    x: 383
-    y: 229
-    width: 170
-    height: 56
-  - type: arrow
-    from: [656, 171]
-    to: [528, 241]
-    label: "Стоп-лист"
+- type: rect
+  description: Карточка товара с ограниченным остатком
+  target: Карточка товара с ограниченным остатком
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 284
+  width: 354
+  height: 336

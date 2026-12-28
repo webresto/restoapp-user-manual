@@ -1,0 +1,7 @@
+URL: http://127.0.0.1:42885/admin/catalog/products
+Path: Expand Pizza category
+Description: RestoApp 2.5 catalog tree (ru), using synthetic demonstration data.
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

@@ -1,7 +1,10 @@
-URL: https://gfcafe.preview.resto.cloud/admin/stock-manager#out-of-stock
-Path: Sidebar -> Catalog -> Stock Manager -> "Нет в наличии" tab
-Description: Shows all items that are currently out of stock. A celebratory message is shown if everything is in stock.
+URL: http://127.0.0.1:42885/admin/stock-manager#out-of-stock
+Path: Open Out of stock tab
+Description: RestoApp 2.5 stock out of stock (en), using synthetic demonstration data.
 
 Annotation:
-- Red oval around the "Нет в наличии" tab.
-- Red arrow above the selected tab with the label "Стоп-лист".
+- Limited-stock product card
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

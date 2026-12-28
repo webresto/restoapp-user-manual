@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/setup-checklist
-Path: Sidebar -> System -> Setup checklist
-Description: Setup checklist with overall progress, Required/Recommended/Optional summary, per-item status and Go to setup links.
+URL: http://127.0.0.1:42885/admin/setup-checklist
+Path: Open setup checklist
+Description: RestoApp 2.5 setup checklist overview (en), using synthetic demonstration data.
 
 Annotation:
-- Progress summary (required/recommended chips)
-- Show hidden toggle
-- Go to setup link
+- Setup progress panel
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

@@ -1,0 +1,7 @@
+URL: http://127.0.0.1:42885/admin/order-kanban
+Path: Sidebar -> Orders -> Current Orders -> List view
+Description: RestoApp 2.5 list view with synthetic orders in multiple states (ru).
+
+Masking:
+- Demonstration customer names, phone numbers, order IDs and administrator login replaced in the browser DOM with placeholders.
+- Example comments localized in the browser DOM for the Russian image.

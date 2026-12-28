@@ -1,22 +1,14 @@
-input: stock_product_actions.png
-width: 2048
-height: 1024
+input: stock_product_actions.ru.png
+description: Bulk actions / Массовые действия
+annotation_goal: Массовые действия с товарами
+width: 1440
+height: 900
 annotations:
-  - type: rect
-    x: 374
-    y: 508
-    width: 196
-    height: 44
-    label: "Disable/Enable"
-  - type: oval
-    x: 578
-    y: 508
-    width: 262
-    height: 44
-    label: "Hide/Show"
-  - type: rect
-    x: 394
-    y: 860
-    width: 414
-    height: 100
-    label: "Управление остатками"
+- type: rect
+  description: Массовые действия с товарами
+  target: Массовые действия с товарами
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 406
+  width: 765
+  height: 36

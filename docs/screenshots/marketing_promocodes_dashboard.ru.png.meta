@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/promocodes-manager
-Path: Sidebar -> Маркетинг -> Промокоды -> вкладка Дашборд
-Description: Дашборд промокодов. Карточки KPI (активные коды, применения, всего/средняя скидка), график применений по дням, топ промокодов и статусы применений за выбранный период.
+URL: http://127.0.0.1:42885/admin/promocodes-manager#dashboard
+Path: Open Dashboard tab
+Description: RestoApp 2.5 marketing promocodes dashboard (ru), using synthetic demonstration data.
 
 Annotation:
-- Вкладки (Дашборд / Промокоды / Активность)
-- Период (7 / 30 / 90 дней + Обновить)
-- Сводные карточки
+- Показатели промокодов
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

@@ -1,3 +1,7 @@
-URL: http://localhost:42880/admin/promotions-manager
-Path: Sidebar -> Marketing -> Promotions
-Description: Promotions list grouped into Configured and Programmed, with kind/status filters, discount summaries and badges.
+URL: http://127.0.0.1:42885/admin/promotions-manager
+Path: Open promotions
+Description: RestoApp 2.5 marketing promotions list (en), using synthetic demonstration data.
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

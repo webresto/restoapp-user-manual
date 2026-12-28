@@ -4,7 +4,7 @@
 
 ## First login & dashboard
 
-- **Initial setup wizard (`About Project`)** — creating the first administrator account opens the **Install Stepper** where you set the technical `PROJECT_NAME`, country (`COUNTRY_ISO`), city, **restaurant timezone (`TZ`)**, default currency, and storefront URLs.
+- **[Installation and first-time setup](installation.md)** — install RestoApp, create the first administrator, and complete the project wizard.
 - **Login security (PoW CAPTCHA)** — the admin sign-in screen protects against brute-force attacks with an automatic Proof-of-Work CAPTCHA solved directly in the browser over HTTPS or `localhost`. *(For local plain-HTTP development stacks only, administrators can set `ENABLE_ADMIN_CAPTCHA=false` in development mode.)*
 - **Dashboard widgets & top bar** — the home screen summarizes live store health (**Dish count**, **Today's Orders**, **Dishes on Stop**, **Working sales channels**, and **Setup checklist** progress), while the top bar provides global search, light/dark theme switching, interface language selection, and quick access to **RestoApp Assistant**.
 

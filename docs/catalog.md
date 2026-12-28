@@ -21,7 +21,7 @@ The **Tree View** lets you browse and organize how folders and dishes are struct
 
 Right-click any folder or dish in the tree for quick actions:
 
-- **View** — inspect folder contents or product attributes.
+- **Create** — add an item where creation is available.
 - **Edit** — open the full product or category form.
 - **Delete** — remove the item from the catalog.
 

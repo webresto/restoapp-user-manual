@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/promotions-manager
-Path: Sidebar -> Маркетинг -> Акции -> открыть настраиваемую акцию
-Description: Редактор настраиваемой акции с переключателем Форма/JSON и блоками Основное, Скидка и На что распространяется; действия Сохранить и Удалить.
+URL: http://127.0.0.1:42885/admin/promotions-manager
+Path: Open Welcome 15% Off promotion
+Description: RestoApp 2.5 marketing promotions form (ru), using synthetic demonstration data.
 
 Annotation:
 - Переключатель Форма / JSON
-- Действия Сохранить / Удалить
-- Тип скидки (Процент / Фиксированная сумма)
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

@@ -1,8 +1,7 @@
-URL: https://restoapp.resto.ws/admin/catalog/products
-Path: Sidebar -> Catalog -> Products -> Select "origin" from the terminal dropdown.
-Description: Hierarchical tree view of the product catalog. Shows root folders like restoapp.org, Add-ons, Sides, Sauces, etc.
+URL: http://127.0.0.1:42885/admin/catalog/products
+Path: Expand Pizza category
+Description: RestoApp 2.5 catalog tree (en), using synthetic demonstration data.
 
-Annotation:
-- Red circle on Category Tree Sidebar area
-- Red circle on the terminal selector dropdown (e.g. "origin")
-- Red circles on root folders (e.g. "restoapp.org", "Add-ons") in the tree
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

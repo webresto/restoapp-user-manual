@@ -1,11 +1,20 @@
 language: ru
 items:
+  - page: installation.ru.md
+    title: "Первый администратор"
+    image: installation_admin.ru.png
+  - page: installation.ru.md
+    title: "Мастер настройки проекта"
+    image: installation_project.ru.png
+  - page: installation.ru.md
+    title: "Дополнительные параметры установки"
+    image: installation_advanced.ru.png
   - page: catalog.ru.md
     title: "Просмотр дерева каталога"
-    image: catalog_tree.png
+    image: catalog_tree.ru.png
   - page: catalog.ru.md
     title: "Действия с продуктом"
-    image: product_actions.png
+    image: product_actions.ru.png
   - page: catalog.ru.md
     title: "Форма редактирования блюда"
     image: catalog_dish_edit_25.ru.png
@@ -19,31 +28,31 @@ items:
     image: catalog_modifiers_tags.ru.png
   - page: orders.ru.md
     title: "Просмотр заказов в режиме Стопка"
-    image: orders_stack.png
+    image: orders_stack.ru.png
   - page: orders.ru.md
     title: "Просмотр заказов в режиме Канбан"
-    image: orders_kanban.png
+    image: orders_kanban.ru.png
   - page: orders.ru.md
     title: "Просмотрщик логов заказа"
     image: orders_logs_viewer.ru.png
   - page: stock-manager.ru.md
     title: "Нет в наличии"
-    image: stock_out_of_stock.png
+    image: stock_out_of_stock.ru.png
     config: stock_out_of_stock.annotate.yml
   - page: stock-manager.ru.md
     title: "Обзор склада"
-    image: stock_overview.png
+    image: stock_overview.ru.png
     config: stock_overview.annotate.yml
   - page: stock-manager.ru.md
     title: "Действия с блюдом"
-    image: stock_product_actions.png
+    image: stock_product_actions.ru.png
     config: stock_product_actions.annotate.yml
   - page: stock-manager.ru.md
     title: "Сортировка"
-    image: stock_sorting.png
+    image: stock_sorting.ru.png
   - page: stock-manager.ru.md
     title: "Режим списка"
-    image: stock_list_view.png
+    image: stock_list_view.ru.png
   - page: sales-channels.ru.md
     title: "Обзор каналов продаж"
     image: sales_channels_overview.ru.png
@@ -102,7 +111,7 @@ items:
     config: notifications_list.annotate.yml
   - page: notifications-manager.ru.md
     title: "Детали уведомления"
-    image: notifications_detail.png
+    image: notifications_detail.ru.png
     config: notifications_detail.annotate.yml
   - page: notification-channels.ru.md
     title: "Список каналов уведомлений"
@@ -121,7 +130,7 @@ items:
     config: setup_checklist_overview.ru.annotate.yml
   - page: orders-report.ru.md
     title: "Отчёт по заказам"
-    image: orders_report.png
+    image: orders_report.ru.png
     config: orders_report.annotate.yml
   - page: ai-assistant.ru.md
     title: "RestoApp Ассистент"

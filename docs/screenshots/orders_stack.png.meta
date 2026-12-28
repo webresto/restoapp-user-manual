@@ -1,3 +1,7 @@
-URL: https://restoapp.resto.ws/admin/order-kanban
-Path: Sidebar -> Orders -> Current Orders -> Click "Вид списком" button in top right.
-Description: Order management in "Stack" (Стопка) mode. This is a list view showing ID, Status, Client, Amount, Creation time, and Comments.
+URL: http://127.0.0.1:42885/admin/order-kanban
+Path: Sidebar -> Orders -> Current Orders -> List view
+Description: RestoApp 2.5 list view with synthetic orders in multiple states (en).
+
+Masking:
+- Demonstration customer names, phone numbers, order IDs and administrator login replaced in the browser DOM with placeholders.
+- Example comments localized in the browser DOM for the Russian image.

@@ -1,3 +1,7 @@
-URL: http://localhost:42880/admin/promocodes-manager
-Path: Sidebar -> Маркетинг -> Промокоды -> вкладка Активность
-Description: Журнал активности: каждый заказ с введённым промокодом с колонками дата/время, код, заказ, скидка и статус.
+URL: http://127.0.0.1:42885/admin/promocodes-manager#activity
+Path: Open Activity tab
+Description: RestoApp 2.5 marketing promocodes activity (ru), using synthetic demonstration data.
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

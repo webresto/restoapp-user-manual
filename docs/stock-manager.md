@@ -8,13 +8,13 @@ Path: **Sidebar → Catalog → Stock Manager** (`/admin/stock-manager`)
 
 ## 🚫 Stop-list (Out of stock)
 
-Opening the Stock Manager starts on the **Stop-list** ("Out of stock") tab — every dish currently unavailable (`balance = 0`), synchronized live from your RMS or set manually by an operator.
+Opening the Stock Manager starts on the **Stop-list** ("Out of stock") tab — dishes with limited stock, including items at zero balance (`balance = 0`), synchronized from your RMS or set manually by an operator.
 
 <figure markdown="1">
   <div class="annotated-screenshot" data-annotation-config="../screenshots/stock_out_of_stock.en.annotate.yml" markdown="1">
 ![Out of stock](screenshots/stock_out_of_stock.png){ loading=lazy }
   </div>
-  <figcaption>Figure 1: Items currently on the Stop-list.</figcaption>
+  <figcaption>Figure 1: Items with limited stock; a balance of zero places an item on the Stop-list.</figcaption>
 </figure>
 
 ---

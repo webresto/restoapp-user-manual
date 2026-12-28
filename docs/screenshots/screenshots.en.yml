@@ -1,5 +1,14 @@
 language: en
 items:
+  - page: installation.md
+    title: "First administrator"
+    image: installation_admin.png
+  - page: installation.md
+    title: "Project setup wizard"
+    image: installation_project.png
+  - page: installation.md
+    title: "Advanced installation settings"
+    image: installation_advanced.png
   - page: catalog.md
     title: "Catalog tree view"
     image: catalog_tree.png

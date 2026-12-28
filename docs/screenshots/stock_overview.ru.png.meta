@@ -1,0 +1,10 @@
+URL: http://127.0.0.1:42885/admin/stock-manager#explore
+Path: Open Explore tab
+Description: RestoApp 2.5 stock overview (ru), using synthetic demonstration data.
+
+Annotation:
+- Группы каталога
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

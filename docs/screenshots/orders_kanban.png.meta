@@ -1,3 +1,7 @@
-URL: https://restoapp.resto.ws/admin/order-kanban
-Path: Sidebar -> Orders -> Current Orders
-Description: Order management in Kanban (Grid) mode. Shows orders sorted by status: Design, Order, Preparing, On the way, Delivered, Rejected.
+URL: http://127.0.0.1:42885/admin/order-kanban
+Path: Sidebar -> Orders -> Current Orders -> Grid view; expand Order, Cooking and On the way
+Description: RestoApp 2.5 Kanban view with synthetic orders in multiple states (en).
+
+Masking:
+- Demonstration customer names, phone numbers, order IDs and administrator login replaced in the browser DOM with placeholders.
+- Example comments localized in the browser DOM for the Russian image.

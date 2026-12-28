@@ -1,8 +1,10 @@
-URL: https://gfcafe.preview.resto.cloud/admin/stock-manager#overview
-Path: Sidebar -> Catalog -> Stock Manager -> "Обзор" tab -> Select a category (e.g., "Добавки")
-Description: Controls for individual products. Includes status toggle, visibility toggle, and stock adjustment buttons (+/-, unlimited).
+URL: http://127.0.0.1:42885/admin/stock-manager?group=pizza#explore
+Path: Open Explore; select Pizza; select grid view
+Description: RestoApp 2.5 stock product actions (en), using synthetic demonstration data.
 
 Annotation:
-- Red arrow pointing to the enable/disable toggle group.
-- Red oval around the hide/show visibility toggle.
-- Red box around the stock adjustment controls with the label "Управление остатками".
+- Bulk availability actions
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

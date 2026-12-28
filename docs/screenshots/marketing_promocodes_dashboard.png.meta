@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/promocodes-manager
-Path: Sidebar -> Marketing -> Promo codes -> Dashboard tab
-Description: Promo codes Dashboard. KPI cards (active codes, applications, total/average discount), the applications-over-time chart, top promo codes and application-status breakdown over a selectable period.
+URL: http://127.0.0.1:42885/admin/promocodes-manager#dashboard
+Path: Open Dashboard tab
+Description: RestoApp 2.5 marketing promocodes dashboard (en), using synthetic demonstration data.
 
 Annotation:
-- Tabs (Dashboard / Promo codes / Activity)
-- Date range selector (7 / 30 / 90 days + Refresh)
-- Summary cards
+- Promo-code summary cards
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

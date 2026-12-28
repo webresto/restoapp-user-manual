@@ -1,3 +1,7 @@
-URL: http://localhost:42880/admin/promotions-manager
-Path: Sidebar -> Маркетинг -> Акции
-Description: Список акций с разделением на Настраиваемые и Прописные, фильтрами по типу/статусу, сводками скидок и бейджами.
+URL: http://127.0.0.1:42885/admin/promotions-manager
+Path: Open promotions
+Description: RestoApp 2.5 marketing promotions list (ru), using synthetic demonstration data.
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

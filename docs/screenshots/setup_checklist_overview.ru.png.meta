@@ -1,8 +1,10 @@
-URL: http://localhost:42880/admin/setup-checklist
-Path: Sidebar -> Система -> Чек-лист настройки
-Description: Чек-лист настройки с общим прогрессом, сводкой Обязательные/Рекомендуемые/Необязательные, статусом по пунктам и ссылками Перейти к настройке.
+URL: http://127.0.0.1:42885/admin/setup-checklist
+Path: Open setup checklist
+Description: RestoApp 2.5 setup checklist overview (ru), using synthetic demonstration data.
 
 Annotation:
-- Сводка прогресса (бейджи обязательные/рекомендуемые)
-- Переключатель Показать скрытые
-- Ссылка Перейти к настройке
+- Прогресс настройки
+
+Masking:
+- Demonstration administrator login replaced with demo in the browser DOM.
+- Demonstration notification IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

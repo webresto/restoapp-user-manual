@@ -1,24 +1,14 @@
-input: stock_overview.png
-output: stock_overview.annotated.png
-width: 2560
-height: 1272
+input: stock_overview.ru.png
+description: Groups / Группы
+annotation_goal: Группы каталога
+width: 1440
+height: 900
 annotations:
-  - type: spotlight
-    x: 215
-    y: 190
-    width: 2130
-    height: 430
-    label: "Навигация по категориям"
-    opacity: 0.4
-  - type: rect
-    x: 748
-    y: 468
-    width: 262
-    height: 124
-    label: "Карточка категории"
-  - type: oval
-    x: 975
-    y: 472
-    width: 48
-    height: 42
-    label: "Видимость"
+- type: rect
+  description: Группы каталога
+  target: Группы каталога
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 345
+  width: 905
+  height: 147
