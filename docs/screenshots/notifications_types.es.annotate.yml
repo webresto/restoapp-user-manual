@@ -1,0 +1,27 @@
+input: notifications_types.es.png
+description: Notifications Manager Settings tab showing notification types list, Events
+  catalog button, and type rule/template editor.
+annotation_goal: Highlight the Events & + Add Type controls and the four configuration
+  sub-tabs of a notification type.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Events catalog button and + Add Type action.
+  target: Events and + Add Type buttons
+  success_criteria: Frames Events and + Add Type buttons cleanly.
+  x: 462
+  y: 216
+  width: 180
+  height: 40
+  label: Eventos y tipo nuevo
+- type: rect
+  description: Sub-tabs for configuring General settings, Delivery Rules (waterfall/budget),
+    Templates, and Logs & Test.
+  target: General / Delivery Rules / Templates / Logs & Test tabs
+  success_criteria: Frames the four editor tabs on the right panel.
+  x: 702
+  y: 294
+  width: 406
+  height: 42
+  label: Reglas, plantillas y pruebas

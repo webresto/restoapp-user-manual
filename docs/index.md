@@ -17,7 +17,7 @@
 
 ## Using this manual
 
-Select any topic in the left sidebar under **System Sections**, use the top search bar to find specific settings or fields, and switch between **English** and **Русский** in the header.
+Select any topic in the left sidebar under **System Sections**, use the top search bar to find specific settings or fields, and switch between **English**, **Русский** and **Español** in the header.
 
 ---
 *RestoApp Team*

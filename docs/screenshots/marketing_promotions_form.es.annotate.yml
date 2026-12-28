@@ -1,0 +1,14 @@
+input: marketing_promotions_form.es.png
+description: Editor mode / Режим редактора
+annotation_goal: Form and JSON selector
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Form and JSON selector
+  target: Form and JSON selector
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 722
+  y: 298
+  width: 164
+  height: 46

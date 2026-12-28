@@ -1,0 +1,26 @@
+input: admin_group_permissions.es.png
+description: Editing the Marketer group under System -> Groups showing department
+  permission tokens.
+annotation_goal: Highlight module/section permission blocks and Global role permissions.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Section-level access tokens for Catalog, Orders, AI assistant, Notifications,
+    Marketing, Reports, and Store.
+  target: Department permission groups
+  success_criteria: Frames the module permission blocks cleanly.
+  x: 266
+  y: 586
+  width: 1150
+  height: 310
+  label: Permisos por modelo de datos
+- type: rect
+  description: Global role permissions for Operator and Marketer.
+  target: Global role permissions column
+  success_criteria: Frames the Global role permissions checkboxes.
+  x: 266
+  y: 512
+  width: 250
+  height: 66
+  label: Miembros

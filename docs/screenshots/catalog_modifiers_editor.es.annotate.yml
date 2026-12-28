@@ -1,0 +1,25 @@
+input: catalog_modifiers_editor.es.png
+description: Two-level visual Modifiers Editor on the dish edit page in RestoApp 2.5.
+annotation_goal: Highlight modifier group rules (category, min/max/free, required)
+  and option rows.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Preview modal trigger and + Add group button.
+  target: Preview and + Add group buttons
+  success_criteria: Frames Preview and + Add group buttons cleanly.
+  x: 948
+  y: 684
+  width: 220
+  height: 42
+  label: Vista previa y grupo nuevo
+- type: rect
+  description: Modifier group category binding and min/max/free/required rules.
+  target: Group 1/1 configuration header
+  success_criteria: Frames the category picker and min/max/free inputs.
+  x: 282
+  y: 732
+  width: 884
+  height: 150
+  label: Reglas del grupo

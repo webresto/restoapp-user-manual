@@ -1,0 +1,14 @@
+input: stock_product_actions.es.png
+description: Bulk actions / Массовые действия
+annotation_goal: Bulk availability actions
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Bulk availability actions
+  target: Bulk availability actions
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 406
+  width: 812
+  height: 36

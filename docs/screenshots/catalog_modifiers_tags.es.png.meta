@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/dish/edit/c1f515f9-0b34-4f08-9c23-5210e4f00dca
+Path: Platform -> Products -> Margherita Pizza -> Edit (Modifiers, Tags, Work Time)
+Description: RestoApp 2.5 catalog modifiers tags (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

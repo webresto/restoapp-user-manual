@@ -1,0 +1,15 @@
+input: fcm_mobile_settings.es.png
+description: FCM mobile settings with the service account JSON upload and key status.
+annotation_goal: The frame follows the upload area without covering the button or
+  help text.
+annotations:
+- type: rect
+  description: Service account JSON upload area
+  target: Service account JSON upload area
+  success_criteria: The frame follows the upload area without covering the button
+    or help text.
+  x: 310
+  y: 343
+  width: 1077
+  height: 179
+  opacity: 0

@@ -1,0 +1,28 @@
+input: fcm_web_settings.es.png
+description: FCM Web push (browsers) setup page showing key status and public Web
+  config & VAPID fields.
+annotation_goal: Highlight the non-secret Service Account status block and the Web
+  config & VAPID section.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Non-secret summary of the uploaded Firebase Service Account key (shared
+    with Mobile push).
+  target: Key not uploaded status block
+  success_criteria: Frames the Service Account summary card.
+  x: 294
+  y: 350
+  width: 1104
+  height: 288
+  label: Web config y VAPID
+- type: rect
+  description: Public Firebase web app config upload and fields (apiKey, projectId,
+    messagingSenderId, appId, vapidKey).
+  target: Web config and VAPID card
+  success_criteria: Frames the Web config and VAPID section.
+  x: 294
+  y: 652
+  width: 1104
+  height: 232
+  label: Campos de la aplicación web

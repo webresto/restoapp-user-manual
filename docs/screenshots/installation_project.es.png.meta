@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42886/admin/install/project
+Path: Fresh local RestoApp 2.5 -> After creating the first administrator and signing in, fill Project ID, country, city and timezone; scroll to include all fields.
+Description: RestoApp 2.5 installation project (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

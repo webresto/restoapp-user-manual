@@ -1,0 +1,14 @@
+input: setup_checklist_overview.es.png
+description: Progress / Прогресс
+annotation_goal: Setup progress panel
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Setup progress panel
+  target: Setup progress panel
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 275
+  y: 172
+  width: 1136
+  height: 136

@@ -1,0 +1,14 @@
+input: stock_overview.es.png
+description: Groups / Группы
+annotation_goal: Catalog groups
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Catalog groups
+  target: Catalog groups
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 345
+  width: 905
+  height: 147

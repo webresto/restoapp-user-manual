@@ -1,0 +1,27 @@
+input: admin_users_list.es.png
+description: System -> Users page showing administrative accounts, role members, and
+  masked API key.
+annotation_goal: Highlight the + create button and the staff accounts table.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Button to create a new admin panel staff user.
+  target: + create button
+  success_criteria: Frames the + create button cleanly.
+  x: 268
+  y: 100
+  width: 92
+  height: 42
+  label: Añadir empleado
+- type: rect
+  description: Administrator flag, confirmation status, and API key columns for staff
+    accounts.
+  target: Role and API key columns
+  success_criteria: Frames the role/administrator and API key columns without overlapping
+    + create.
+  x: 610
+  y: 174
+  width: 806
+  height: 192
+  label: Administrador y clave API

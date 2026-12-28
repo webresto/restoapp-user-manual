@@ -1,0 +1,14 @@
+input: stock_out_of_stock.es.png
+description: Out of stock / Нет в наличии
+annotation_goal: Limited-stock product card
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Limited-stock product card
+  target: Limited-stock product card
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 299
+  y: 284
+  width: 354
+  height: 336

@@ -1,0 +1,35 @@
+input: notifications_dashboard.es.png
+description: Notifications Manager Dashboard tab in v2.5 with four section tabs, KPI
+  cards, and status distribution.
+annotation_goal: Highlight the 4-tab switcher, KPI cards, and delivery status breakdown.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: 'Top-level section tabs: Dashboard, Settings, Channels, Activity.'
+  target: Four-tab bar top-right
+  success_criteria: Frames the four section tabs cleanly.
+  x: 982
+  y: 112
+  width: 412
+  height: 52
+  label: 4 secciones
+- type: rect
+  description: KPI tiles summarizing total notifications, total cost, average cost,
+    and channels used.
+  target: Row of 4 KPI cards
+  success_criteria: Frames all four KPI metric cards.
+  x: 316
+  y: 290
+  width: 1058
+  height: 136
+  label: Indicadores de volumen y coste
+- type: rect
+  description: Delivery status breakdown bar showing sent, read, and failed counts.
+  target: By status card
+  success_criteria: Frames the By status card cleanly.
+  x: 858
+  y: 428
+  width: 534
+  height: 150
+  label: Distribución por estado

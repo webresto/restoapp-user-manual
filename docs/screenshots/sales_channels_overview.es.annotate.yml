@@ -1,0 +1,34 @@
+input: sales_channels_overview.es.png
+description: Sales Channels for an English-language project in Vietnam. The page shows
+  the configured website, the Marketplace shortcut and regional recommendations including
+  Facebook page / Messenger.
+annotation_goal: Show where to open Marketplace and find channel recommendations for
+  the project country.
+annotations:
+- type: rect
+  description: Shortcut to Marketplace channel providers.
+  target: All sales channels in marketplace
+  success_criteria: The frame clearly identifies the control without obscuring its
+    text.
+  x: 1100
+  y: 111
+  width: 293
+  height: 46
+- type: rect
+  description: Country-specific recommendations.
+  target: Recommended for VN heading
+  success_criteria: The frame clearly identifies the control without obscuring its
+    text.
+  x: 314
+  y: 712
+  width: 236
+  height: 40
+- type: rect
+  description: Facebook page / Messenger is suggested for Vietnam.
+  target: Facebook page / Messenger recommendation card
+  success_criteria: The frame clearly identifies the control without obscuring its
+    text.
+  x: 672
+  y: 776
+  width: 344
+  height: 108

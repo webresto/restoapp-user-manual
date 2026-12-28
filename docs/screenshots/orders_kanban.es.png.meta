@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/order-kanban
+Path: Sidebar -> Orders -> Current Orders -> Grid view; expand Order, Cooking and On the way
+Description: RestoApp 2.5 orders kanban (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

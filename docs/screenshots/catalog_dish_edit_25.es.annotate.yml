@@ -1,0 +1,13 @@
+input: catalog_dish_edit_25.es.png
+description: Dish form with the SKU, description, ingredients, and Save button.
+annotation_goal: The frame encloses both inputs while keeping their labels readable.
+annotations:
+- type: rect
+  description: SKU and description inputs
+  target: SKU and description inputs
+  success_criteria: The frame encloses both inputs while keeping their labels readable.
+  x: 264
+  y: 319
+  width: 927
+  height: 328
+  opacity: 0

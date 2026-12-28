@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/modules/versions
+Path: Sidebar -> Store -> Extensions
+Description: RestoApp 2.5 extensions installed (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

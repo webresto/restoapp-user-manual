@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42886/admin/install/project
+Path: Fresh local RestoApp 2.5 -> Open Advanced Settings and scroll down to backend URL, currency, locale, storefront URLs and Next.
+Description: RestoApp 2.5 installation advanced (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

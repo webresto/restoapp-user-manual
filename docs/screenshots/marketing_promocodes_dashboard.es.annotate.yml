@@ -1,0 +1,14 @@
+input: marketing_promocodes_dashboard.es.png
+description: Statistics / Статистика
+annotation_goal: Promo-code summary cards
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Promo-code summary cards
+  target: Promo-code summary cards
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 321
+  y: 288
+  width: 1046
+  height: 132

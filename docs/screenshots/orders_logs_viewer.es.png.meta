@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/model/order/edit/ord-demo-1001
+Path: Sidebar -> Platform -> Orders -> Edit -> Order Logs
+Description: RestoApp 2.5 orders logs viewer (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

@@ -75,6 +75,29 @@ plugins:
                 - 'Отчёт по заказам': orders-report.md
                 - 'RestoApp Ассистент': ai-assistant.md
                 - 'Настройки FCM': fcm-settings.md
+        - locale: es
+          name: Español
+          build: true
+          site_name: Manual de usuario de RestoApp
+          site_description: Manual de usuario del panel de administración de RestoApp
+          nav:
+            - 'Secciones del sistema':
+                - 'Inicio': index.md
+                - 'Instalación y configuración inicial': installation.md
+                - 'Catálogo de productos': catalog.md
+                - 'Gestión de stock': stock-manager.md
+                - 'Gestión de pedidos': orders.md
+                - 'Canales de venta': sales-channels.md
+                - 'Extensiones y Marketplace': extensions.md
+                - 'Marketing': marketing.md
+                - 'Usuarios y grupos': users-and-groups.md
+                - 'Notificaciones': notifications-manager.md
+                - 'Canales de notificación': notification-channels.md
+                - 'Ajustes del sistema': settings-manager.md
+                - 'Lista de configuración': setup-checklist.md
+                - 'Informe de pedidos': orders-report.md
+                - 'RestoApp Assistant': ai-assistant.md
+                - 'Ajustes de FCM': fcm-settings.md
 
 nav:
   - 'System Sections':

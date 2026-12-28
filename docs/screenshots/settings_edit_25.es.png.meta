@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/settings-manager#NO_SYNC_OUT_OF_STOCKS
+Path: Sidebar -> System -> Settings -> NO_SYNC_OUT_OF_STOCKS
+Description: RestoApp 2.5 settings edit 25 (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

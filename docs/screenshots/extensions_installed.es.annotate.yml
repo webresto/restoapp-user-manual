@@ -1,0 +1,28 @@
+input: extensions_installed.es.png
+description: Installed Extensions page listing installed modules and core packages
+  with versions.
+annotation_goal: Highlight the Marketplace catalog button and the installed extensions
+  list with Remove buttons.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Button opening the Marketplace module catalog.
+  target: Install module button top-right
+  success_criteria: The rectangle frames the Install module button without covering
+    its text.
+  x: 1148
+  y: 94
+  width: 140
+  height: 46
+  label: Instalar desde Marketplace
+- type: rect
+  description: List of installed extensions and core packages with versions and Remove
+    buttons.
+  target: Installed modules list card
+  success_criteria: The rectangle frames the installed modules table cleanly.
+  x: 398
+  y: 194
+  width: 890
+  height: 445
+  label: Módulos y versiones

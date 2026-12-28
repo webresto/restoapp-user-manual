@@ -1,0 +1,27 @@
+input: notifications_list.es.png
+description: Notifications Manager Activity tab in v2.5 with History, Send notification,
+  and Send test sub-tabs.
+annotation_goal: Highlight the Activity sub-tabs and the filterable delivery history
+  list.
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Sub-tabs for Notification history, manual Send notification, and event
+    Send test.
+  target: Activity sub-tabs row
+  success_criteria: Frames the three Activity sub-tabs.
+  x: 296
+  y: 190
+  width: 440
+  height: 46
+  label: Historial, envío y prueba
+- type: rect
+  description: Filter panel and sent notifications table with status badges.
+  target: Notification history panel
+  success_criteria: Frames the Notification history filters and rows.
+  x: 316
+  y: 350
+  width: 1056
+  height: 240
+  label: Filtros

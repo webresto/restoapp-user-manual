@@ -1,0 +1,14 @@
+input: sales_channels_editor.es.png
+description: Platforms / Платформы
+annotation_goal: Platforms field
+width: 1440
+height: 900
+annotations:
+- type: rect
+  description: Platforms field
+  target: Platforms field
+  success_criteria: Outline the relevant area without obscuring its contents.
+  x: 580
+  y: 408
+  width: 263
+  height: 66

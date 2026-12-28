@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/order-kanban
+Path: Sidebar -> Orders -> Current Orders -> List view
+Description: RestoApp 2.5 orders stack (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.

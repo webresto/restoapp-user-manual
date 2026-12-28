@@ -1,0 +1,6 @@
+URL: http://127.0.0.1:42885/admin/stock-manager?group=pizza#explore
+Path: Open Explore; select Pizza; select list view
+Description: RestoApp 2.5 stock list view (es), using synthetic demonstration data.
+
+Masking:
+- Demonstration login, IDs, email addresses and phone numbers replaced with placeholders in the browser DOM where visible.
