@@ -35,6 +35,8 @@
 
 ## 🛍️ Установка модулей из Marketplace
 
+Публичный каталог модулей можно также посмотреть в браузере: [marketplace.restoapp.org](https://marketplace.restoapp.org/).
+
 Нажмите **Установить модуль** (`Install module`) в правом верхнем углу — либо перейдите по кнопке **Установить провайдер** / **Все каналы продаж в маркетплейсе** из раздела [Каналы продаж](sales-channels.md), — чтобы открыть каталог Marketplace (`/admin/modules/catalog`).
 
 <figure markdown="1">

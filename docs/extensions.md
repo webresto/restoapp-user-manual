@@ -35,6 +35,8 @@ Click **Remove** on any non-system module and confirm the prompt. Removing a mod
 
 ## 🛍️ Installing from the Marketplace
 
+You can also browse the public module catalog on the web: [marketplace.restoapp.org](https://marketplace.restoapp.org/).
+
 Click **Install module** in the top-right corner (or follow an **Install provider** / **All sales channels in marketplace** link from [Sales Channels](sales-channels.md)) to open the Marketplace catalog (`/admin/modules/catalog`).
 
 <figure markdown="1">
