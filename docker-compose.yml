@@ -2,7 +2,10 @@ version: '3.8'
 
 services:
   docs:
-    build: .
+    build:
+      context: .
+      target: build
+    entrypoint: ["mkdocs"]
     container_name: restoapp-docs
     ports:
       - "8000:8000"
